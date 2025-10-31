@@ -1,0 +1,1060 @@
+subject,difficulty,question,option_a,option_b,option_c,option_d,correct_answer
+Computer Science,Easy,What is an algorithm?,A programming language,A set of instructions to solve a problem,Step-by-step guide to the internet,A program on a computer,B
+Computer Science,Easy,What does CPU stand for?,Computer Program Unit,Central Program Utility,Computer Processing Unit,Central Processing Unit,D
+Computer Science,Easy,What is a variable in programming?,A container that stores data,An error,A type of loop,A constant value,A
+Computer Science,Easy,What does HTML stand for?,High Tech Modern Language,Home Tool Markup Language,Hyper Text Markup Language,Hyper Transfer Machine Language,C
+Computer Science,Easy,What is a loop in programming?,A repeating sequence of instructions,A computer mouse,An error message,A type of variable,A
+Computer Science,Easy,"In binary, what does '10' represent in decimal?",2,0,10,1,A
+Computer Science,Easy,What is debugging?,Deleting programs,Finding and fixing errors in code,Creating new programs,Running programs,B
+Computer Science,Easy,What is the Internet?,A global network of computers,An operating system,A single computer,A programming language,A
+Computer Science,Easy,What is a byte?,1 bit,16 bits,8 bits,32 bits,C
+Computer Science,Easy,What does WWW stand for?,Wide World Web,Web World Wide,World Wide Web,World Web Wide,C
+Computer Science,Easy,What is software?,The monitor,Programs and applications,The keyboard,The physical parts of a computer,B
+Computer Science,Easy,What is hardware?,Computer viruses,Internet connections,The physical parts of a computer,Programs and applications,C
+Computer Science,Easy,What is an input device?,A device that prints data,A device that enters data into a computer,A device that shows data,A device that stores data,B
+Computer Science,Easy,Which of these is an output device?,Monitor,Scanner,Mouse,Keyboard,A
+Computer Science,Easy,What is RAM?,Read Access Memory,Random Access Memory,Real Access Memory,Rapid Access Memory,B
+Computer Science,Easy,What does URL stand for?,Universal Reference Link,Universal Resource Locator,United Resource Link,Uniform Resource Locator,D
+Computer Science,Easy,What is a bug in programming?,An error in the code,A new feature,A type of virus,An insect in the computer,A
+Computer Science,Easy,What is coding?,Writing instructions for computers,Typing on a keyboard,Playing video games,Using the internet,A
+Computer Science,Easy,What is a function in programming?,An error,A variable,A type of loop,A reusable block of code,D
+Computer Science,Easy,What does GB stand for in computer storage?,Giant Byte,Gigabyte,Good Byte,Great Bit,B
+Computer Science,Easy,What is an operating system?,A type of game,A web browser,A programming language,Software that manages computer hardware,D
+Computer Science,Easy,Which of these is a programming language?,Microsoft Word,Windows,Python,Google Chrome,C
+Computer Science,Easy,What is digital citizenship?,Using technology responsibly and ethically,Playing games,Creating websites,Living in a digital city,A
+Computer Science,Easy,What is a password used for?,To browse the web,To print documents,To turn on the computer,To protect your accounts and data,D
+Computer Science,Easy,What is cyberbullying?,A programming term,Bullying that happens online or through technology,A type of computer virus,A video game,B
+Computer Science,Easy,What should you do if you see cyberbullying?,Report it to an adult or authority,Share it with others,Join in,Ignore it,A
+Computer Science,Easy,What is personal information?,Information about websites,Information about programs,Information that identifies you specifically,Information about computers,C
+Computer Science,Easy,Should you share your password with friends?,"No, never",Only on Fridays,"Yes, always",Only with best friends,A
+Computer Science,Easy,What is phishing?,A way to catch fish online,Trying to trick people into giving personal information,A type of game,A programming language,B
+Computer Science,Easy,What is a search engine?,A type of car engine,A tool to find information on the internet,A programming language,A computer part,B
+Computer Science,Easy,Which is a search engine?,Python,Microsoft Word,Windows,Google,D
+Computer Science,Easy,What does 'copy and paste' mean?,Cutting paper,Printing documents,Deleting files,Duplicating and moving text or files,D
+Computer Science,Easy,What is a file?,A tool for woodworking,A collection of data stored on a computer,A type of folder,An internet browser,B
+Computer Science,Easy,What is a folder used for?,To organize files on a computer,To play games,To hold paper,To browse the internet,A
+Computer Science,Easy,What does 'save' mean in computing?,To store data for later use,To print a document,To delete a file,To close a program,A
+Computer Science,Easy,What is an email?,Electronic mail sent over the internet,A type of file,A website,A letter sent by postal mail,A
+Computer Science,Easy,What is an attachment in email?,The email address,A file sent with an email,The subject line,The email body,B
+Computer Science,Easy,What is a web browser?,A program to search the internet,A type of website,A program used to access and view websites,A computer part,C
+Computer Science,Easy,Which of these is a web browser?,Chrome,Python,Word,Windows,A
+Computer Science,Easy,What does 'download' mean?,To print files,To transfer files from the internet to your computer,To delete files,To upload files,B
+Computer Science,Easy,What does 'upload' mean?,To save files,To download files,To transfer files from your computer to the internet,To delete files,C
+Computer Science,Easy,What is a website?,A computer program,A collection of related web pages,A physical location,A type of email,B
+Computer Science,Easy,What is computational thinking?,Using social media,Problem-solving using computer science concepts,Playing computer games,Thinking about computers,B
+Computer Science,Easy,What is pattern recognition in computer science?,Programming patterns,Recognizing patterns in fabric,Creating patterns,Identifying similarities and trends in data,D
+Computer Science,Easy,What is decomposition in computer science?,Composing music,Breaking down complex problems into smaller parts,Combining programs,Deleting files,B
+Computer Science,Easy,What is abstraction in computing?,A type of loop,Abstract art,A programming language,Focusing on important information and ignoring unnecessary details,D
+Computer Science,Easy,What is sequence in programming?,An error,The specific order in which instructions are executed,A type of variable,Random order,B
+Computer Science,Easy,What is selection in programming?,Making decisions in code using if/else statements,Choosing a programming language,Selecting text,Selecting files,A
+Computer Science,Easy,What is iteration?,A variable,A single instruction,Repetition of a process or instructions,An error,C
+Computer Science,Easy,"In binary, what are the only two digits used?",0 and 1,A and B,X and Y,1 and 2,A
+Computer Science,Medium,What is an IP address?,An email address,A type of password,A website address,Internet Protocol address that identifies a device on a network,D
+Computer Science,Medium,What is a conditional statement?,Code that executes based on whether a condition is met,An error message,A type of loop,A statement that's always true,A
+Computer Science,Medium,What does 'syntax' mean in programming?,The meaning of code,The length of code,The speed of code execution,The rules for writing code correctly,D
+Computer Science,Medium,What is a boolean value?,A number,A string of text,A list,True or False,D
+Computer Science,Medium,What is an array?,A single value,An error,A collection of similar values stored together,A type of loop,C
+Computer Science,Medium,What is a string in programming?,A number,A sequence of text or characters,A loop,A function,B
+Computer Science,Medium,What does '==' mean in programming?,Comparison operator for equality,Not equal operator,Greater than operator,Assignment operator,A
+Computer Science,Medium,What is a 'for loop' used for?,Storing data,Creating functions,Repeating code a specific number of times,Making decisions,C
+Computer Science,Medium,What is a 'while loop'?,A variable,A loop that never ends,A type of function,A loop that runs while a condition remains true,D
+Computer Science,Medium,What is an 'if statement'?,Code that runs only if a condition is true,A type of loop,A variable,A statement that's always true,A
+Computer Science,Medium,What is encryption?,Uploading data,Downloading data,Deleting data,Converting data into a secret code for security,D
+Computer Science,Medium,What is a database?,An organized collection of structured data,A web browser,A type of code,A programming language,A
+Computer Science,Medium,What is a compiler?,A database,A program that translates code into machine language,A web browser,A text editor,B
+Computer Science,Medium,What is open source software?,Software that's closed to modification,Software with publicly available source code,Software that costs money,Software that's broken,B
+Computer Science,Medium,What is malware?,Malicious software designed to harm computer systems,A programming language,Good software,An operating system,A
+Computer Science,Medium,What is a firewall?,A type of virus,A security system that monitors and controls network traffic,A programming language,A physical wall of fire,B
+Computer Science,Medium,What is cloud computing?,Computing in the sky,A programming language,Storing and accessing data over the internet instead of locally,A type of weather app,C
+Computer Science,Medium,What is an integer?,A decimal number,A whole number without decimals,A text value,A boolean value,B
+Computer Science,Medium,What is a float in programming?,Text,A number that can have decimal points,True or False,A whole number,B
+Computer Science,Medium,What does 'debug' mean?,To find and fix errors in code,To write new code,To create bugs,To delete programs,A
+Computer Science,Medium,What is pseudocode?,A programming language,An error message,Fake code that doesn't work,A plain language description of how code should work,D
+Computer Science,Medium,What is a nested loop?,A single simple loop,A loop placed inside another loop,A function,A broken loop,B
+Computer Science,Medium,What is a parameter in a function?,An error,The function name,A value passed into a function when called,The function result,C
+Computer Science,Medium,What does 'return' do in a function?,Loops the function,Prints the function,Sends a value back from the function to the caller,Deletes the function,C
+Computer Science,Medium,What is a comment in code?,Text that explains code but doesn't execute,A variable,An error,Code that executes,A
+Computer Science,Medium,What symbol starts a comment in Python?,#,/*,--,//,A
+Computer Science,Medium,What is a logic error?,A syntax error,A missing semicolon,Code that runs but produces incorrect results,A compile error,C
+Computer Science,Medium,What is a runtime error?,A spelling error,An error when writing code,A completely correct program,An error that occurs while the program is running,D
+Computer Science,Medium,What does HTTP stand for?,Home Transfer Protocol,Hypertext Transfer Protocol,Hyper Tech Protocol,High Tech Transfer Protocol,B
+Computer Science,Medium,What is HTTPS?,HTTP with added security/encryption,A programming language,HTTP without any security,An operating system,A
+Computer Science,Medium,What is bandwidth?,The width of a musical band,A programming term,The amount of data that can be transferred over a network,A type of virus,C
+Computer Science,Medium,What is a pixel?,A programming language,A computer part,A type of program,The smallest unit of a digital image or display,D
+Computer Science,Medium,What is resolution in digital images?,The color of an image,The size of a file in bytes,How fast images load,The number of pixels in an image determining quality,D
+Computer Science,Medium,What is a GIF?,An animated image file format,A computer part,A type of virus,A programming language,A
+Computer Science,Medium,What is JPEG?,A compressed image file format,A programming language,A video format,A text format,A
+Computer Science,Medium,What is PDF?,Portable Document Format,A web browser,A type of image,A programming language,A
+Computer Science,Medium,What is ASCII?,An operating system,A programming language,A type of virus,A character encoding standard using numbers,D
+Computer Science,Medium,What is Unicode?,A programming language,A single code type,A type of virus,A universal character encoding standard for all languages,D
+Computer Science,Medium,What is a GUI?,Graphical Unit Integration,Graphical User Interface,General User Input,Great User Interface,B
+Computer Science,Medium,What is CLI?,Code Language Integration,Central Line Interface,Computer Language Interface,Command Line Interface,D
+Computer Science,Medium,What is a cache?,A type of virus,Temporary storage for faster data access,Physical money,A programming language,B
+Computer Science,Medium,What is a cookie in web browsing?,A baked snack,A virus,A programming language,Small data files stored by websites on your computer,D
+Computer Science,Medium,What is streaming?,A flowing river,Uploading files,Downloading entire files first,Continuous transmission of audio or video data,D
+Computer Science,Medium,What is a server?,A client computer,A restaurant waiter,A computer that provides services or data to other computers,A programming language,C
+Computer Science,Medium,What is a client?,A server computer,A programming language,A computer that requests services from a server,A business customer,C
+Computer Science,Medium,What is a computer network?,Connected computers that can share resources and data,A programming language,A single isolated computer,A fishing net,A
+Computer Science,Medium,What is WiFi?,A computer part,Wireless network technology for internet connection,A type of physical cable,A programming language,B
+Computer Science,Medium,What is bandwidth throttling?,Deleting files,Intentionally slowing down internet speed,Uploading data,Increasing internet speed,B
+Computer Science,Medium,What is two-factor authentication?,Logging in twice,Using two different methods to verify your identity,Using one password,Using two usernames,B
+Computer Science,Medium,What is a computer virus?,Malicious code that replicates and spreads to harm computers,A biological virus,An operating system,A helpful program,A
+Computer Science,Medium,What is spam in computing?,Unwanted or unsolicited email messages,A food product,A computer part,A programming language,A
+Computer Science,Medium,What is a trojan horse in computing?,A helpful program,A Greek mythology story,A web browser,Malware disguised as legitimate software,D
+Computer Science,Medium,What is social engineering in cybersecurity?,Manipulating people psychologically to reveal confidential information,Creating websites,Building social networks,Engineering social media platforms,A
+Computer Science,Medium,What does VPN stand for?,Visual Private Node,Virtual Private Network,Very Private Network,Variable Public Network,B
+Computer Science,Medium,What is machine learning?,A programming language,AI technology where systems learn from data,Teaching machines to physically move,Building physical machines,B
+Computer Science,Medium,What does AI stand for?,Advanced Interface,Artificial Intelligence,Actual Intelligence,Automated Input,B
+Computer Science,Medium,What is a chatbot?,A messaging app,An AI program that simulates conversation with humans,A chat room,A person who chats a lot,B
+Computer Science,Hard,What is recursion in programming?,A function that calls itself to solve problems,An error,A simple loop,A variable type,A
+Computer Science,Hard,What is object-oriented programming (OOP)?,Programming about physical objects,Programming with only loops,Programming without any functions,Programming paradigm using objects and classes,D
+Computer Science,Hard,What is a class in OOP?,A blueprint or template for creating objects,A school classroom,A type of loop,An error type,A
+Computer Science,Hard,What is inheritance in OOP?,One class acquiring properties and methods from another class,A type of loop,A variable,Receiving money from relatives,A
+Computer Science,Hard,What is polymorphism in OOP?,Having a single form only,An error,Objects of different types treated as objects of a common type,Having multiple forms,C
+Computer Science,Hard,What is encapsulation in OOP?,Showing all data publicly,A type of loop,Hiding internal data and methods within a class,A variable,C
+Computer Science,Hard,What is a binary search algorithm?,Random searching,Searching for binary numbers only,Efficient search in sorted data by repeatedly dividing in half,Searching sequentially one by one,C
+Computer Science,Hard,What is a stack data structure?,Last In First Out (LIFO) data structure,Always sorted data,Random access structure,First In First Out (FIFO) structure,A
+Computer Science,Hard,What is a queue data structure?,Sorted data structure,Random access structure,First In First Out (FIFO) data structure,Last In First Out structure,C
+Computer Science,Hard,What is a linked list?,A text string,A simple array,A list written on paper,Data structure with nodes linked via pointers,D
+Computer Science,Hard,What is a hash table?,A function,A data structure using key-value pairs with hash function,An error,A type of loop,B
+Computer Science,Hard,What is time complexity?,The time spent writing code,When the code was written,How long the code text is,How algorithm runtime grows with input size,D
+Computer Science,Hard,What is space complexity?,Amount of memory an algorithm uses,How much screen space code takes,The size of a file on disk,The length of code in lines,A
+Computer Science,Hard,What is bubble sort?,Simple sorting by repeatedly comparing adjacent elements,No sorting at all,Sorting soap bubbles,Most efficient sorting algorithm,A
+Computer Science,Hard,What is merge sort?,Simplest possible sorting,Divide and conquer sorting algorithm,Merging files together,No sorting,B
+Computer Science,Hard,What is a tree data structure?,A linear structure,A loop structure,A plant structure,Hierarchical structure with nodes and parent-child relationships,D
+Computer Science,Hard,What is a binary tree?,A simple list,A tree with only numbers,Tree where each node has at most two children,Tree with unlimited children per node,C
+Computer Science,Hard,What is a graph in computer science?,A loop,A number line,A visual chart,Data structure with nodes connected by edges,D
+Computer Science,Hard,What is a pointer in programming?,A pointing finger,Variable that stores a memory address,A loop type,A function type,B
+Computer Science,Hard,What is garbage collection?,Manually deleting files,Automatic memory management and deallocation,Cleaning up code comments,Cleaning physical trash,B
+Computer Science,Hard,What is a race condition?,A competitive race,A function,A loop,When program behavior depends on timing of events,D
+Computer Science,Hard,What is deadlock in computing?,A security feature,When processes wait for each other indefinitely,A loop type,A broken physical lock,B
+Computer Science,Hard,What is multithreading?,Using multiple sewing threads,Running multiple threads of execution concurrently,A simple loop,Single sequential execution,B
+Computer Science,Hard,What is a regular expression?,Pattern used for matching and manipulating text,A normal mathematical expression,A standard equation,A variable,A
+Computer Science,Hard,What does JSON stand for?,Java Simple Object Network,JavaScript Object Notation,Just Simple Object Names,Java Standard Object Notation,B
+Computer Science,Hard,What does XML stand for?,Extended Machine Language,Extra Markup Language,Extensible Markup Language,Extreme Markup Language,C
+English Language Arts,Easy,What is a noun?,An action word,A describing word,A connecting word,"A person, place, thing, or idea",D
+English Language Arts,Easy,What is a verb?,A connecting word,An action or state of being word,A describing word,A person or place,B
+English Language Arts,Easy,What is an adjective?,An action word,A word that describes a noun,A connecting word,A person or place,B
+English Language Arts,Easy,What is an adverb?,"A word that modifies a verb, adjective, or another adverb",A conjunction,A noun,A pronoun,A
+English Language Arts,Easy,What is the past tense of 'run'?,Running,Runs,Runned,Ran,D
+English Language Arts,Easy,What is a synonym for 'happy'?,Joyful,Sad,Angry,Tired,A
+English Language Arts,Easy,What is an antonym for 'hot'?,Heated,Warm,Cold,Boiling,C
+English Language Arts,Easy,What type of sentence makes a statement?,Imperative,Interrogative,Declarative,Exclamatory,C
+English Language Arts,Easy,What type of sentence asks a question?,Declarative,Imperative,Interrogative,Exclamatory,C
+English Language Arts,Easy,What is the subject of a sentence?,What is being said,The action,Who or what the sentence is about,The ending,C
+English Language Arts,Easy,What is the predicate of a sentence?,Who the sentence is about,The subject,The beginning,What the subject does or is,D
+English Language Arts,Easy,What is a pronoun?,A connecting word,A word that replaces a noun,A describing word,An action word,B
+English Language Arts,Easy,Which word is a pronoun?,Run,Happy,Quickly,She,D
+English Language Arts,Easy,What is a conjunction?,A describing word,An action word,A noun,A word that connects words or groups of words,D
+English Language Arts,Easy,Which word is a conjunction?,She,Jump,Beautiful,And,D
+English Language Arts,Easy,What is a proper noun?,"A specific name of a person, place, or thing",An action,A description,Any general noun,A
+English Language Arts,Easy,Which is a proper noun?,city,dog,Minnesota,book,C
+English Language Arts,Easy,What punctuation ends a statement?,Exclamation point,Question mark,Period,Comma,C
+English Language Arts,Easy,What punctuation ends a question?,Period,Exclamation point,Question mark,Comma,C
+English Language Arts,Easy,What is a compound word?,A foreign word,A three-syllable word,A complex word,Two words joined to make one,D
+English Language Arts,Easy,Which is a compound word?,Happy,Running,Rainbow,Beautiful,C
+English Language Arts,Easy,What is a prefix?,A word part added to the end,A suffix,A whole word,A word part added to the beginning,D
+English Language Arts,Easy,What does the prefix 'un-' mean?,Not or opposite of,After,Before,Again,A
+English Language Arts,Easy,What is a suffix?,A whole word,A prefix,A word part added to the end,A word part added to the beginning,C
+English Language Arts,Easy,What does the suffix '-less' mean?,Full of,Without,More,Most,B
+English Language Arts,Easy,What is a contraction?,A shortened form of two words,A long word,A proper noun,A verb,A
+English Language Arts,Easy,What does 'can't' stand for?,can to,cannot,can and,can it,B
+English Language Arts,Easy,What is the plural of 'child'?,Childes,Childs,Children,Childern,C
+English Language Arts,Easy,What is the plural of 'mouse'?,Mouses,Mice,Mooses,Mices,B
+English Language Arts,Easy,What is alliteration?,The end rhyme,A type of poem,A story,Repetition of the same beginning sound,D
+English Language Arts,Easy,Which sentence shows alliteration?,I like school.,Peter Piper picked peppers.,She is happy.,The dog ran fast.,B
+English Language Arts,Easy,What is a simile?,A direct comparison,An exaggeration,Giving human qualities to objects,A comparison using 'like' or 'as',D
+English Language Arts,Easy,Which is an example of a simile?,He runs like the wind.,She is a star.,I'm so hungry I could eat a horse.,The wind whispered.,A
+English Language Arts,Easy,What is a metaphor?,A sound word,An exaggeration,A comparison using 'like' or 'as',A direct comparison without 'like' or 'as',D
+English Language Arts,Easy,Which is an example of a metaphor?,He is as tall as a tree.,She runs like a cheetah.,Time is money.,The bell rang loudly.,C
+English Language Arts,Easy,What is personification?,A comparison,An exaggeration,Writing about a person,Giving human qualities to non-human things,D
+English Language Arts,Easy,Which shows personification?,The car is red.,He is tall like a tree.,The wind whispered through the trees.,She sings beautifully.,C
+English Language Arts,Easy,What is hyperbole?,An extreme exaggeration,A sound word,A direct comparison,Giving human qualities to objects,A
+English Language Arts,Easy,Which is an example of hyperbole?,He runs fast.,The flower is pretty.,I'm so hungry I could eat a horse.,She is happy.,C
+English Language Arts,Easy,What is onomatopoeia?,An exaggeration,A comparison,Words that imitate sounds,A type of poem,C
+English Language Arts,Easy,Which word is an onomatopoeia?,Happy,Quickly,Beautiful,Buzz,D
+English Language Arts,Easy,What is the main idea of a passage?,The central point or message,A small detail,The title,The author's name,A
+English Language Arts,Easy,What are supporting details?,The title,Information that supports the main idea,The main idea,The conclusion only,B
+English Language Arts,Easy,What is a synonym for 'big'?,Tiny,Small,Large,Little,C
+English Language Arts,Easy,What is an antonym for 'fast'?,Quick,Slow,Rapid,Swift,B
+English Language Arts,Easy,What is a homophone?,Words that look the same,The same word repeated,Rhyming words,Words that sound the same but have different meanings,D
+English Language Arts,Easy,Which pair are homophones?,happy/sad,run/walk,to/two,cat/dog,C
+English Language Arts,Easy,What does 'theme' mean in literature?,The setting,The underlying message or lesson,The characters,The title,B
+English Language Arts,Easy,What is the setting of a story?,The problem,The main character,The solution,Where and when the story takes place,D
+English Language Arts,Easy,What is a character?,The problem,The place,A person or animal in a story,The time period,C
+English Language Arts,Easy,What is the plot of a story?,The theme,The sequence of events,The characters,The setting,B
+English Language Arts,Easy,What is conflict in a story?,Agreement between characters,The happy ending,The problem or struggle,The setting,C
+English Language Arts,Easy,What is the climax of a story?,The beginning,The setting,The turning point or most exciting part,The end,C
+English Language Arts,Easy,What is the resolution of a story?,How the conflict is solved,The middle,The problem,The beginning,A
+English Language Arts,Easy,What is first-person point of view?,All-knowing narrator,No narrator,The narrator is a character using 'I' or 'we',The narrator is outside the story,C
+English Language Arts,Easy,What is third-person point of view?,"Using 'he,' 'she,' or 'they'",No pronouns,Using 'you',Using 'I' or 'we',A
+English Language Arts,Easy,What is a fact?,Something that can be proven true,A belief,A feeling,An opinion,A
+English Language Arts,Easy,What is an opinion?,A personal belief or judgment,A definition,A fact,Something proven true,A
+English Language Arts,Easy,Which is a fact?,The Earth orbits the Sun.,Summer is the best season.,Pizza is the best food.,Dogs are better than cats.,A
+English Language Arts,Easy,Which is an opinion?,There are 50 states in the USA.,The sky is blue.,Chocolate ice cream is delicious.,Water freezes at 32°F.,C
+English Language Arts,Easy,What is a verb tense?,A feeling,"When an action takes place (past, present, future)",A type of noun,A description,B
+English Language Arts,Easy,Which sentence is in past tense?,I am going now.,I go every day.,I will go tomorrow.,I went yesterday.,D
+English Language Arts,Easy,Which sentence is in present tense?,I walk to school every day.,I walked to school.,I had walked.,I will walk tomorrow.,A
+English Language Arts,Easy,Which sentence is in future tense?,I am eating.,I will eat breakfast.,I ate breakfast.,I eat breakfast.,B
+English Language Arts,Easy,What is a complete sentence?,A group of words with a subject and predicate expressing a complete thought,A fragment,Just a subject,Just a verb,A
+English Language Arts,Easy,Which is a complete sentence?,The dog.,In the morning.,She reads books.,Running fast.,C
+English Language Arts,Easy,What is a sentence fragment?,A question,An incomplete sentence missing a subject or predicate,A run-on sentence,A complete sentence,B
+English Language Arts,Easy,What is a run-on sentence?,Two or more sentences joined incorrectly,A complete sentence,A fragment,A short sentence,A
+English Language Arts,Medium,What is the author's purpose in a persuasive text?,To entertain,To convince or persuade the reader,To confuse,To inform only,B
+English Language Arts,Medium,What is the author's purpose in an informational text?,To confuse,To teach or inform,To persuade,To entertain only,B
+English Language Arts,Medium,What is the author's purpose in a narrative?,To give directions,To entertain or tell a story,To persuade,To inform only,B
+English Language Arts,Medium,What is foreshadowing?,The setting description,The ending of a story,Hints about what will happen later,Looking back at past events,C
+English Language Arts,Medium,What is a flashback?,Interruption showing past events,A bright light,Looking forward,The climax,A
+English Language Arts,Medium,What is imagery?,The theme,Descriptive language that appeals to the senses,Pictures in a book,The plot,B
+English Language Arts,Medium,What is mood in literature?,The author's attitude,The plot,The atmosphere or feeling created for the reader,The setting,C
+English Language Arts,Medium,What is tone in literature?,The setting,The mood,The author's attitude toward the subject,The theme,C
+English Language Arts,Medium,What is irony?,A description,A comparison,When the opposite of what's expected happens,A straightforward statement,C
+English Language Arts,Medium,What is an idiom?,A literal phrase,A comparison,A description,An expression with a figurative meaning different from the literal,D
+English Language Arts,Medium,What does the idiom 'raining cats and dogs' mean?,Not raining,Raining very heavily,Animals falling from sky,A light drizzle,B
+English Language Arts,Medium,What does 'break a leg' mean?,Be careful,Good luck,Actually break your leg,Run fast,B
+English Language Arts,Medium,What is a biography?,A fictional story,An autobiography,A poem,A true story of someone's life written by another person,D
+English Language Arts,Medium,What is an autobiography?,A fictional story,A poem,A true story of one's own life written by oneself,A biography,C
+English Language Arts,Medium,What is fiction?,Made-up or imaginary stories,Nonfiction,Poetry only,True stories,A
+English Language Arts,Medium,What is nonfiction?,Poetry only,Writing based on facts and real events,Fiction,Made-up stories,B
+English Language Arts,Medium,What is a genre?,A category or type of literature,An author,A character,A setting,A
+English Language Arts,Medium,Which is a genre of fiction?,Biography,Fantasy,Textbook,Encyclopedia,B
+English Language Arts,Medium,What is fantasy in literature?,Fiction with magical or supernatural elements,Nonfiction,Realistic fiction,Biography,A
+English Language Arts,Medium,What is realistic fiction?,Poetry,Fiction that could happen in real life,Fantasy with magic,Nonfiction,B
+English Language Arts,Medium,What is historical fiction?,Fantasy,Nonfiction history,Science fiction,Fiction set in a real time period in history,D
+English Language Arts,Medium,What is science fiction?,Fantasy,Fiction based on scientific concepts or future technology,Historical fiction,Realistic fiction,B
+English Language Arts,Medium,What is a mystery?,A known story,A story with a puzzle or crime to solve,A love story,A historical account,B
+English Language Arts,Medium,What is poetry?,Long prose,"Literary work using rhythm, imagery, and figurative language",A biography,A textbook,B
+English Language Arts,Medium,What is a stanza in poetry?,A line,The title,A group of lines in a poem,A word,C
+English Language Arts,Medium,What is rhyme scheme?,The topic,The rhythm,The theme,The pattern of rhyming words at the end of lines,D
+English Language Arts,Medium,What is a haiku?,A three-line Japanese poem with 5-7-5 syllable pattern,A novel,A long poem,A story,A
+English Language Arts,Medium,What is free verse poetry?,A haiku,A limerick,Poetry with strict rhyme,Poetry without regular rhyme or rhythm,D
+English Language Arts,Medium,What is an inference?,Information stated directly,A conclusion based on evidence and reasoning,The theme,A guess with no evidence,B
+English Language Arts,Medium,What is a prediction?,A fact,An educated guess about what will happen,The ending,Looking at the past,B
+English Language Arts,Medium,What is cause and effect?,A comparison,Two separate things,A contrast,One event (cause) leads to another (effect),D
+English Language Arts,Medium,What is compare and contrast?,Finding similarities and differences,Making predictions,Finding only differences,Finding only similarities,A
+English Language Arts,Medium,What is a summary?,A brief statement of main points,A prediction,A detailed retelling,An opinion,A
+English Language Arts,Medium,What should a good summary include?,Only main ideas and key details,Every detail,Only the ending,Only opinions,A
+English Language Arts,Medium,What is context clues?,Hints in surrounding text that help determine meaning,Dictionary definitions,The answer key,The title,A
+English Language Arts,Medium,"What type of context clue is 'The arid, or dry, desert'?",Contrast,Inference,Definition or restatement,Example,C
+English Language Arts,Medium,What is a root word?,A compound word,A plant root,The base word before adding prefixes or suffixes,A proper noun,C
+English Language Arts,Medium,What does the root 'graph' mean?,Speak,See,Write or draw,Sound,C
+English Language Arts,Medium,What does the root 'bio' mean?,Water,Life,Air,Earth,B
+English Language Arts,Medium,What does the prefix 're-' mean?,Again or back,Before,Not,After,A
+English Language Arts,Medium,What does the prefix 'pre-' mean?,Again,Not,After,Before,D
+English Language Arts,Medium,What does the suffix '-ful' mean?,Full of,One who,State of,Without,A
+English Language Arts,Medium,What does the suffix '-er' mean?,One who does,Full of,Without,State of,A
+English Language Arts,Medium,What is an independent clause?,An incomplete thought,A dependent clause,A clause that can stand alone as a sentence,A fragment,C
+English Language Arts,Medium,What is a dependent clause?,A complete sentence,A clause that cannot stand alone,A complete thought,An independent clause,B
+English Language Arts,Medium,What is a complex sentence?,A sentence with one independent and one dependent clause,A simple sentence,A fragment,Two simple sentences,A
+English Language Arts,Medium,What is a compound sentence?,Two or more independent clauses joined together,A complex sentence,A fragment,One simple sentence,A
+English Language Arts,Medium,What punctuation joins independent clauses in a compound sentence?,"Comma and conjunction, or semicolon",Period,Exclamation point,Question mark,A
+English Language Arts,Medium,What is dialogue?,The theme,The setting,The narrator's words,Conversation between characters,D
+English Language Arts,Medium,What punctuation marks are used for dialogue?,Quotation marks,Brackets,Dashes,Parentheses,A
+English Language Arts,Medium,What is a thesis statement?,A question,A fact,The main argument or claim in an essay,A quote,C
+English Language Arts,Medium,Where is the thesis statement usually found?,In the introduction,It's not needed,In the conclusion,In the middle,A
+English Language Arts,Medium,What is a topic sentence?,The conclusion,The main idea of a paragraph,An example,A supporting detail,B
+English Language Arts,Medium,What is the purpose of a conclusion paragraph?,To wrap up and reinforce the main points,To add new information,To introduce the topic,To ask questions,A
+English Language Arts,Medium,What is a transition word?,A word that connects ideas and shows relationships,A verb,An adjective,A noun,A
+English Language Arts,Medium,Which is a transition word showing contrast?,However,First,Also,Additionally,A
+English Language Arts,Medium,Which transition word shows addition?,Furthermore,But,Although,However,A
+English Language Arts,Medium,What is parallel structure?,Using the same grammatical form for similar elements,Random organization,No structure,Different structures,A
+English Language Arts,Medium,Which sentence has parallel structure?,"She likes hiking, to swim, and bikes.","She likes hiking, swimming, and biking.","She likes to hike, swimming, and bikes.","She likes hiking, to swim, and bike.",B
+English Language Arts,Medium,What is a misplaced modifier?,A verb,A modifier that's too far from what it modifies,A correctly placed modifier,A noun,B
+English Language Arts,Medium,What is subject-verb agreement?,Subjects and verbs disagree,Subjects and verbs must agree in number,Subjects aren't needed,Verbs come before subjects,B
+English Language Arts,Medium,Which sentence has correct subject-verb agreement?,The dogs runs fast.,The dog run fast.,The dog are running fast.,The dogs run fast.,D
+English Language Arts,Medium,What is a possessive noun?,A noun that shows ownership,A noun that describes,A noun that shows action,A plural noun,A
+English Language Arts,Medium,How do you make most singular nouns possessive?,Add -s,Add 's,Add -es,Add s',B
+English Language Arts,Medium,How do you make most plural nouns ending in 's' possessive?,Add ' only,Add -s,Add 's,Add -es,A
+English Language Arts,Medium,What is the possessive form of 'children'?,childern's,childrens',childrens,children's,D
+English Language Arts,Medium,What are commonly confused words?,Words that sound or look similar but have different meanings,Synonyms,Homophones only,Antonyms,A
+English Language Arts,Medium,Which sentence uses 'their' correctly?,Their going to the store.,Their books are on the table.,There books are new.,They're books are here.,B
+English Language Arts,Medium,Which sentence uses 'you're' correctly?,Your the best.,You're sister is nice.,Your going to love this.,You're going to love this.,D
+English Language Arts,Medium,Which sentence uses 'its' correctly?,Its been raining.,The dog wagged it's tail.,Its a beautiful day.,The cat licked its paw.,D
+English Language Arts,Medium,What does 'affect' mean as a verb?,A result,To accomplish,To influence or change,A feeling,C
+English Language Arts,Medium,What does 'effect' mean as a noun?,A result or consequence,To influence,A cause,To affect,A
+English Language Arts,Medium,When do you use 'good'?,To modify verbs,After action verbs,Never,To modify nouns (adjective),D
+English Language Arts,Medium,When do you use 'well'?,To modify nouns,Before nouns,To modify verbs (adverb) or describe health,Never,C
+English Language Arts,Hard,What is symbolism in literature?,The plot,The setting,Using objects or elements to represent deeper meanings,Literal meaning,C
+English Language Arts,Hard,What might a dove symbolize?,War,Confusion,Peace or purity,Anger,C
+English Language Arts,Hard,What is allegory?,A biography,A poem,A story where characters and events represent abstract ideas,A literal story,C
+English Language Arts,Hard,What is dramatic irony?,Characters know everything,The audience knows less than characters,The audience knows more than the characters,There's no irony,C
+English Language Arts,Hard,What is verbal irony?,Saying exactly what you mean,Shouting,Not speaking,Saying the opposite of what you mean,D
+English Language Arts,Hard,What is situational irony?,What you expect happens,The opposite of what's expected happens,No surprise,Expected outcome,B
+English Language Arts,Hard,What is a motif in literature?,The setting,A recurring element that has symbolic significance,The plot,The main character,B
+English Language Arts,Hard,What is an archetype?,A unique character,A specific setting,A modern character,A universal symbol or character type recurring across literature,D
+English Language Arts,Hard,What is a protagonist?,The main character or hero,A minor character,The villain,The narrator,A
+English Language Arts,Hard,What is an antagonist?,The narrator,The hero,A friend,The character or force opposing the protagonist,D
+English Language Arts,Hard,What is characterization?,The methods used to develop characters,The setting,The theme,The plot,A
+English Language Arts,Hard,What is direct characterization?,Author directly states character traits,Implied traits,Showing through actions,No description,A
+English Language Arts,Hard,What is indirect characterization?,No characterization,Setting description,"Character traits revealed through actions, thoughts, and dialogue",Author states traits directly,C
+English Language Arts,Hard,What is a dynamic character?,A character who doesn't change,A minor character,The narrator,A character who undergoes significant change,D
+English Language Arts,Hard,What is a static character?,A changing character,The antagonist,A character who stays the same throughout,The protagonist,C
+English Language Arts,Hard,What is a round character?,A flat character,"A complex, well-developed character",A simple character,A minor character,B
+English Language Arts,Hard,What is a flat character?,A round character,A complex character,The protagonist,"A simple, one-dimensional character",D
+English Language Arts,Hard,What is internal conflict?,Conflict with nature,Conflict with society,Conflict with another character,Conflict within a character's mind,D
+English Language Arts,Hard,What is external conflict?,Conflict within oneself,No conflict,Conflict with outside forces,Mental conflict,C
+English Language Arts,Hard,What is man vs. nature conflict?,Character against society,Character against himself,Character against natural forces,Character against another character,C
+English Language Arts,Hard,What is man vs. society conflict?,Character against himself,Character against social norms or systems,Character against nature,Character against another character,B
+English Language Arts,Hard,What is omniscient point of view?,Limited knowledge,First person,All-knowing narrator who knows all thoughts and feelings,Second person,C
+English Language Arts,Hard,What is limited point of view?,All-knowing narrator,No narrator,Narrator knows thoughts of only one character,Second person,C
+English Language Arts,Hard,What is second-person point of view?,Using 'they',Using 'I' or 'we',Using 'he' or 'she',Using 'you' to address the reader,D
+English Language Arts,Hard,What is narrative structure?,The theme,The organization and framework of a story,The characters,The setting,B
+English Language Arts,Hard,What is in medias res?,Not starting,Starting at the end,Starting in the middle of action,Starting at the beginning,C
+English Language Arts,Hard,What is a frame story?,No story,A simple story,A story within a story,A short story,C
+English Language Arts,Hard,What is stream of consciousness?,Narrative mimicking natural flow of thoughts,Dialogue,Organized thoughts,Third person narration,A
+English Language Arts,Hard,What is diction?,The theme,The author's choice and use of words,A dictionary,The plot,B
+English Language Arts,Hard,What is syntax?,Tone,The arrangement of words and phrases to create sentences,Theme,Word choice,B
+English Language Arts,Hard,What is connotation?,Emotional or cultural associations of a word,Pronunciation,Denotation,Dictionary definition,A
+English Language Arts,Hard,What is denotation?,Literal dictionary definition of a word,Emotional meaning,Connotation,Suggestion,A
+English Language Arts,Hard,What is an oxymoron?,A long phrase,A comparison,Two contradictory terms together,Two similar words,C
+English Language Arts,Hard,Which is an example of an oxymoron?,Pretty flower,Jumbo shrimp,Tall building,Fast car,B
+English Language Arts,Hard,What is a paradox?,A question,A lie,A seemingly contradictory statement that may be true,A simple statement,C
+English Language Arts,Hard,What is anaphora?,Different beginnings,Repetition of a word or phrase at the beginning of successive clauses,Alliteration,Rhyming words,B
+English Language Arts,Hard,What is assonance?,Repetition of vowel sounds within words,Alliteration,Rhyming at the end,Consonant repetition,A
+English Language Arts,Hard,What is consonance?,Vowel repetition,Alliteration,Assonance,Repetition of consonant sounds within or at end of words,D
+English Language Arts,Hard,What is euphemism?,Formal language,Harsh language,Slang,A mild expression substituted for a harsh one,D
+English Language Arts,Hard,What is an example of euphemism?,Passed away,Killed,Dead,Died,A
+English Language Arts,Hard,What is satire?,Biography,"Using humor, irony, or exaggeration to criticize",Serious writing,Historical account,B
+English Language Arts,Hard,What is parody?,Serious copy,Humorous imitation of a work,Biography,Original work,B
+English Language Arts,Hard,What is juxtaposition?,Agreement,Similarity,Placing contrasting elements side by side,Separation,C
+English Language Arts,Hard,What is pacing in writing?,Setting,Walking speed,The speed at which a story unfolds,Character development,C
+English Language Arts,Hard,What is voice in writing?,Spoken words,Narration only,Dialogue,The unique style and personality in writing,D
+English Language Arts,Hard,What is rhetoric?,Science,Math,Simple communication,The art of effective or persuasive speaking or writing,D
+English Language Arts,Hard,What is ethos in rhetoric?,Timing,Appeal to credibility or character,Logical appeal,Emotional appeal,B
+English Language Arts,Hard,What is pathos in rhetoric?,Ethical appeal,Logical appeal,Timing,Appeal to emotions,D
+English Language Arts,Hard,What is logos in rhetoric?,Emotional appeal,Ethical appeal,Timing,Appeal to logic and reason,D
+Math,Easy,What is 15% of 200?,35,25,30,40,C
+Math,Easy,What is 3/4 expressed as a decimal?,1.0,0.75,0.5,0.25,B
+Math,Easy,What is the square root of 144?,10,11,13,12,D
+Math,Easy,"If x + 7 = 15, what is x?",6,9,7,8,D
+Math,Easy,What is 25% of 80?,15,25,30,20,D
+Math,Easy,What is 1/2 + 1/4?,3/4,2/6,1/3,1/6,A
+Math,Easy,What is 2.5 × 4?,8,10,14,12,B
+Math,Easy,What is the value of 5²?,25,15,10,20,A
+Math,Easy,What is 100 - 37?,73,57,63,67,C
+Math,Easy,What is 12 × 8?,102,84,96,88,C
+Math,Easy,What is 144 ÷ 12?,11,13,10,12,D
+Math,Easy,What is the perimeter of a square with sides of 5 cm?,15 cm,10 cm,25 cm,20 cm,D
+Math,Easy,What is 0.5 as a fraction?,1/2,2/3,1/3,1/4,A
+Math,Easy,What is 50% as a decimal?,50,0.05,0.5,5.0,C
+Math,Easy,What is the area of a rectangle 4 cm by 6 cm?,20 cm²,10 cm²,28 cm²,24 cm²,D
+Math,Easy,What is 7 + 8 × 2?,22,15,23,30,C
+Math,Easy,What is the absolute value of -15?,15,0,-15,30,A
+Math,Easy,What is a prime number?,Any number,A negative number,An even number,A number divisible only by 1 and itself,D
+Math,Easy,Which is a prime number?,9,6,4,7,D
+Math,Easy,What is the least common multiple (LCM) of 3 and 4?,7,15,12,24,C
+Math,Easy,What is the greatest common factor (GCF) of 12 and 18?,6,9,3,2,A
+Math,Easy,What is 3⁴?,81,27,12,64,A
+Math,Easy,What is the reciprocal of 1/4?,-4,1/4,4,0.25,C
+Math,Easy,What is 5/8 as a decimal?,0.75,0.8,0.625,0.58,C
+Math,Easy,What is 60% as a fraction in simplest form?,6/10,2/3,3/5,5/8,C
+Math,Easy,What is the sum of the angles in a triangle?,90°,180°,270°,360°,B
+Math,Easy,How many sides does a hexagon have?,6,8,7,5,A
+Math,Easy,What is the formula for the area of a circle?,πd,2πr,πr²,r²,C
+Math,Easy,What is the circumference formula?,r²π,πr²,πd²,2πr,D
+Math,Easy,What is an even number?,Divisible by 3,Divisible by 2,Divisible by 5,Any number,B
+Math,Easy,What is an odd number?,Not divisible by 2,Divisible by 4,Divisible by 2,Negative,A
+Math,Easy,What is 2/3 + 1/3?,2/6,3/3 or 1,4/6,3/6,B
+Math,Easy,What is 5/6 - 1/6?,6/12,5/12,4/6 or 2/3,4/12,C
+Math,Easy,What is 1/2 × 1/3?,1/3,1/5,2/6,1/6,D
+Math,Easy,What is 1/2 ÷ 1/4?,1/8,2,1/2,4,B
+Math,Easy,What is the mode in a data set?,The most frequently occurring value,The average,The middle value,The range,A
+Math,Easy,What is the median?,The middle value when ordered,The average,The most common,The difference,A
+Math,Easy,What is the mean?,The middle value,The average of all values,The most common value,The range,B
+Math,Easy,What is the range in statistics?,The most common value,The difference between highest and lowest values,The average,The middle value,B
+Math,Easy,What is an integer?,A fraction,A decimal,A percentage,"A whole number (positive, negative, or zero)",D
+Math,Easy,Which is an integer?,-3,1/2,2.5,0.5,A
+Math,Easy,What is a rational number?,Any number,A number that can be expressed as a fraction,A negative number,An irrational number,B
+Math,Easy,What is 0.25 as a percentage?,0.25%,250%,25%,2.5%,C
+Math,Easy,What is 3/5 as a percentage?,60%,30%,35%,53%,A
+Math,Easy,"What is the place value of 7 in 3,725?",Tens,Thousands,Hundreds,Ones,C
+Math,Easy,"What is 4,000 + 300 + 20 + 5 in standard form?","4,352","4,235","4,253","4,325",D
+Math,Easy,What is 5.67 rounded to the nearest whole number?,7,5.7,5,6,D
+Math,Easy,What is 8.24 rounded to the nearest tenth?,8.2,8.24,8.3,8.0,A
+Math,Easy,"What is the value of the digit 5 in 52,000?",500,"50,000",5,50,B
+Math,Easy,"What is 1,000 × 100?","10,000,000","10,000","1,000,000","100,000",D
+Math,Easy,What is 10% of 150?,15,25,10,20,A
+Math,Easy,What is 2/5 + 1/5?,3/5,1/5,3/10,2/10,A
+Math,Easy,What is 7 - 2.5?,5,5.5,9.5,4.5,D
+Math,Easy,What is 0.8 + 0.7?,15,1.5,1.4,0.15,B
+Math,Easy,What is 20 ÷ 0.5?,0.4,40,4,10,B
+Math,Easy,What is the value of π (pi) approximately?,3.5,3.14,4,3.0,B
+Math,Easy,What shape has 4 equal sides and 4 right angles?,Square,Trapezoid,Rhombus,Rectangle,A
+Math,Easy,What is a right angle?,45°,180°,90°,360°,C
+Math,Easy,What is an acute angle?,More than 90°,180°,Less than 90°,Exactly 90°,C
+Math,Easy,What is an obtuse angle?,180°,Between 90° and 180°,Exactly 90°,Less than 90°,B
+Math,Easy,What is a straight angle?,180°,90°,270°,360°,A
+Math,Easy,How many degrees in a circle?,360°,270°,180°,90°,A
+Math,Easy,What is the volume formula for a rectangular prism?,l × w × h,l + w + h,2(l + w + h),l × w,A
+Math,Easy,What is a polygon?,A curved shape,A closed figure with straight sides,A circle,A 3D shape,B
+Math,Easy,How many sides does a pentagon have?,6,5,7,4,B
+Math,Easy,How many sides does an octagon have?,9,8,6,7,B
+Math,Easy,What is a quadrilateral?,A 3-sided shape,A 4-sided polygon,A circle,A 5-sided shape,B
+Math,Easy,Which is NOT a quadrilateral?,Square,Rectangle,Triangle,Trapezoid,C
+Math,Easy,What is the sum of angles in a quadrilateral?,180°,270°,360°,540°,C
+Math,Medium,Solve for y: 2y + 6 = 18,5,7,6,4,C
+Math,Medium,What is the least common multiple of 6 and 8?,12,24,48,18,B
+Math,Medium,"If 3x = 27, what is x?",6,8,9,7,C
+Math,Medium,Solve: 4x - 5 = 15,4,6,5,7,C
+Math,Medium,What is 3⁵?,81,243,125,15,B
+Math,Medium,What is the value of x in 2x + 3 = 15?,5,6,8,7,B
+Math,Medium,Simplify: 3(x + 4),3x + 7,3x + 12,3x + 4,x + 12,B
+Math,Medium,What is 5x - 2x?,7x,3x²,10x,3x,D
+Math,Medium,Solve: x/4 = 8,16,32,4,2,B
+Math,Medium,"What is the slope of a line through (0,0) and (2,4)?",2,1/2,1,4,A
+Math,Medium,What is the y-intercept in y = 2x + 5?,5,2,0,x,A
+Math,Medium,What form is y = mx + b?,Standard form,Point-slope form,Slope-intercept form,Vertex form,C
+Math,Medium,Solve: -3x = 12,36,-36,4,-4,D
+Math,Medium,What is 4² + 3²?,14,49,7,25,D
+Math,Medium,Simplify: 2x + 3x - x,4x,x,6x,5x,A
+Math,Medium,What is the area of a triangle with base 8 and height 5?,40,80,13,20,D
+Math,Medium,What is the formula for area of a triangle?,b + h,1/2(bh),bh,2bh,B
+Math,Medium,What is 20% of 250?,75,25,100,50,D
+Math,Medium,"If a shirt costs $40 and is 25% off, what's the discount amount?",$10,$20,$5,$15,A
+Math,Medium,What is the sale price after 20% off $60?,$40,$48,$54,$50,B
+Math,Medium,Convert 3/8 to a decimal,0.475,0.325,0.375,0.425,C
+Math,Medium,What is 35% as a fraction in simplest form?,7/10,35/50,35/100,7/20,D
+Math,Medium,Solve: 2(x + 3) = 14,2,3,4,1,C
+Math,Medium,What is the perimeter of a rectangle 7 cm by 4 cm?,22 cm,14 cm,28 cm,11 cm,A
+Math,Medium,What is the area of a circle with radius 3? (Use π ≈ 3.14),9.42,28.26,18.84,37.68,B
+Math,Medium,What is the circumference of a circle with radius 5? (Use π ≈ 3.14),157,31.4,15.7,78.5,B
+Math,Medium,What is the Pythagorean theorem?,a + b = c,a² + b² = c²,a² - b² = c²,a × b = c,B
+Math,Medium,"In a right triangle with legs 3 and 4, what is the hypotenuse?",6,7,8,5,D
+Math,Medium,"What is the distance between points (0,0) and (3,4)?",25,5,12,7,B
+Math,Medium,What is 2⁻³?,-6,-8,1/6,1/8,D
+Math,Medium,Simplify: (2x)(3x),5x,5x²,6x,6x²,D
+Math,Medium,What is the GCF of 24 and 36?,8,4,6,12,D
+Math,Medium,What is the LCM of 4 and 6?,2,24,12,10,C
+Math,Medium,Solve: x² = 49,49,-7 only,±7,7 only,C
+Math,Medium,What is √64?,8,32,4,16,A
+Math,Medium,What is √100 + √25?,15,125,12.5,5,A
+Math,Medium,Evaluate: 2³ × 2²,2⁴ or 16,2⁶ or 64,2¹ or 2,2⁵ or 32,D
+Math,Medium,What is 5! (5 factorial)?,120,625,5,25,A
+Math,Medium,"In the ratio 3:5, if the first term is 12, what is the second?",25,15,18,20,D
+Math,Medium,Simplify the ratio 12:18,4:6,6:9,3:2,2:3,D
+Math,Medium,What is 0.05 × 1000?,500,5000,5,50,D
+Math,Medium,What is 75 ÷ 0.5?,37.5,7.5,15,150,D
+Math,Medium,Convert 2.5 hours to minutes,200 minutes,250 minutes,150 minutes,125 minutes,C
+Math,Medium,How many inches are in 3 feet?,36 inches,24 inches,12 inches,48 inches,A
+Math,Medium,What is the volume of a cube with side length 3?,81,27,18,9,B
+Math,Medium,What is the surface area of a cube with side length 2?,8,12,16,24,D
+Math,Medium,Solve: 3x + 2 = 2x + 7,9,5,3,7,B
+Math,Medium,"What is the midpoint between (2,4) and (8,10)?","(4,6)","(10,14)","(6,8)","(5,7)",D
+Math,Medium,"If a = 3 and b = 4, what is 2a + 3b?",17,18,19,20,B
+Math,Medium,What is 30% of 60?,20,25,18,15,C
+Math,Medium,A number increased by 25% becomes 50. What's the original number?,30,40,45,35,B
+Math,Medium,What is the area of a trapezoid with bases 6 and 10 and height 4?,64,40,32,24,C
+Math,Medium,What is the formula for volume of a cylinder?,πrh,πr²h,πr²,2πrh,B
+Math,Medium,How many lines of symmetry does a square have?,8,6,2,4,D
+Math,Medium,What type of triangle has all equal sides?,Isosceles,Scalene,Right,Equilateral,D
+Math,Medium,What type of triangle has two equal sides?,Obtuse,Scalene,Equilateral,Isosceles,D
+Math,Medium,What type of triangle has no equal sides?,Scalene,Equilateral,Right,Isosceles,A
+Math,Medium,What is a complementary angle to 35°?,180°,35°,145°,55°,D
+Math,Medium,What is a supplementary angle to 110°?,110°,80°,180°,70°,D
+Math,Medium,"Two angles are complementary. If one is 40°, what's the other?",40°,50°,90°,140°,B
+Math,Medium,"Two angles are supplementary. If one is 75°, what's the other?",75°,105°,180°,115°,B
+Math,Medium,What is the interior angle sum of a pentagon?,720°,360°,900°,540°,D
+Math,Medium,What is each interior angle of a regular hexagon?,90°,120°,108°,135°,B
+Math,Medium,Solve for x: x/5 = 12,17,2.4,7,60,D
+Math,Medium,What is 15% of 200?,30,20,50,40,A
+Math,Medium,Evaluate: |−8|,-8,-1/8,8,0,C
+Math,Medium,What is |-5| + |-3|?,-8,8,-2,2,B
+Math,Medium,Solve: 5x - 10 = 25,7,11,5,9,A
+Math,Medium,What is the slope of a horizontal line?,Undefined,0,1,-1,B
+Math,Medium,What is the slope of a vertical line?,1,0,Undefined,-1,C
+Math,Medium,"In scientific notation, what is 3,500?",3.5 × 10²,3.5 × 10³,0.35 × 10⁴,35 × 10²,B
+Math,Medium,"In scientific notation, what is 0.0045?",45 × 10⁻⁴,4.5 × 10³,4.5 × 10⁻³,4.5 × 10⁻²,C
+Math,Medium,What is 2.5 × 10⁴ in standard form?,"25,000","250,000","2,500",250,A
+Math,Medium,What is the probability of flipping heads on a fair coin?,0,1,1/4,1/2,D
+Math,Medium,What is the probability of rolling a 3 on a standard die?,1/2,1/3,1/6,3/6,C
+Math,Medium,"If you roll two dice, how many possible outcomes are there?",6,48,12,36,D
+Math,Medium,What is the interquartile range (IQR)?,Max - Min,Median - Q1,Q3 - Q1,Q3 + Q1,C
+Math,Hard,Solve: 3x² = 75,±15,±5,±25,±3,B
+Math,Hard,Factor: x² + 5x + 6,(x + 4)(x + 2),(x - 2)(x - 3),(x + 1)(x + 6),(x + 2)(x + 3),D
+Math,Hard,Solve: x² - 9 = 0,±9,9 only,±3,3 only,C
+Math,Hard,What is the quadratic formula?,x = -b / 2a,x = -b ± √(b² - 4ac) / 2a,x = √(b² - 4ac),x = b ± √(b² + 4ac) / 2a,B
+Math,Hard,Simplify: (x² + 2x - 3)/(x - 1),x + 3,x + 2,x - 2,x - 3,A
+Math,Hard,What is the vertex form of a parabola?,y = a(x - h)² + k,y = mx + b,y = ax² + bx + c,y = ax + b,A
+Math,Hard,"Solve the system: x + y = 10, x - y = 2","x=6, y=4","x=5, y=5","x=8, y=2","x=7, y=3",A
+Math,Hard,"Solve: 2x + 3y = 12, x = 3",y = 3,y = 6,y = 2,y = 4,C
+Math,Hard,What is the discriminant in ax² + bx + c = 0?,b² + 4ac,b² - 4ac,4ac - b²,-b ± √(b² - 4ac),B
+Math,Hard,"If the discriminant is negative, how many real solutions?",Infinite,2,1,0,D
+Math,Hard,Simplify: √(50),10√5,25√2,5√2,2√5,C
+Math,Hard,Simplify: √(75),3√5,15√5,5√3,25√3,C
+Math,Hard,What is √(18) simplified?,6√3,9√2,3√2,2√9,C
+Math,Hard,Solve: |x - 5| = 3,"x = -2, 8","x = 5, 3","x = 2, 8","x = 2, -8",C
+Math,Hard,Solve: |2x + 4| = 10,"x = -3, 7","x = 3, -7","x = -3, -7","x = 3, 7",B
+Math,Hard,What is the inverse of f(x) = 2x + 4?,f⁻¹(x) = x/2 - 4,f⁻¹(x) = 2x - 4,f⁻¹(x) = (x - 4)/2,f⁻¹(x) = (x + 4)/2,C
+Math,Hard,Evaluate: log₂(8),8,2,4,3,D
+Math,Hard,Evaluate: log₁₀(1000),4,3,2,10,B
+Math,Hard,What is the domain of f(x) = √x?,x ≥ 0,All real numbers,x ≤ 0,x > 0,A
+Math,Hard,What is the range of f(x) = x²?,All real numbers,y ≥ 0,y > 0,y ≤ 0,B
+Math,Hard,"If f(x) = 2x + 1, what is f(3)?",6,7,5,8,B
+Math,Hard,"If g(x) = x² - 4, what is g(-2)?",8,-8,0,4,C
+Math,Hard,What is the solution to 2ˣ = 16?,2,4,16,8,B
+Math,Hard,Simplify: (2a³b²)(3a²b),5a⁵b³,6a⁶b²,6a⁵b³,5a⁶b³,C
+Math,Hard,Simplify: (x⁴)/(x²),x³,x⁶,x²,x⁸,C
+Math,Hard,What is (a + b)²?,a² - 2ab + b²,a² + b²,2a² + 2b²,a² + 2ab + b²,D
+Math,Hard,What is (a - b)(a + b)?,2ab,a² - b²,a² + b²,a² - 2ab + b²,B
+Math,Hard,The sum of three consecutive integers is 63. What is the smallest?,22,23,21,20,D
+Math,Hard,"A rectangle's length is twice its width. If perimeter is 60, what's the width?",10,20,30,15,A
+Math,Hard,What is the surface area of a sphere with radius 3? (Use π ≈ 3.14),113.04,28.26,226.08,56.52,A
+Math,Hard,What is the volume of a sphere with radius 3? (Use π ≈ 3.14),28.26,84.78,113.04,56.52,C
+Math,Hard,"In a 30-60-90 triangle, if the shortest side is 1, what's the hypotenuse?",2,3,√3,√2,A
+Math,Hard,"In a 45-45-90 triangle, if a leg is 5, what's the hypotenuse?",5,5√2,10,5√3,B
+Math,Hard,What is sin(30°)?,√3/2,0,1,1/2,D
+Math,Hard,What is cos(60°)?,1/2,1,0,√3/2,A
+Math,Hard,What is tan(45°)?,√3,1,0,√2,B
+Math,Hard,"In a right triangle, if one leg is 5 and the hypotenuse is 13, what's the other leg?",15,12,8,10,B
+Math,Hard,"What is the equation of a circle with center (0,0) and radius 5?",(x-5)² + (y-5)² = 25,x² + y² = 5,x² + y² = 25,x + y = 5,C
+Math,Hard,What is the distance formula?,(x₂-x₁)² + (y₂-y₁)²,√[(x₂-x₁) + (y₂-y₁)],√[(x₂-x₁)² + (y₂-y₁)²],x₂-x₁ + y₂-y₁,C
+Math,Hard,What is the standard deviation a measure of?,Middle value,Spread or variability in data,Most common value,Average value,B
+Math,Hard,"In a normal distribution, what percentage of data falls within 1 standard deviation of the mean?",95%,99.7%,50%,68%,D
+Math,Hard,What is the coefficient of x in 3x² + 5x - 2?,-2,2,5,3,C
+Math,Hard,Simplify: (x² - 4)/(x + 2),x + 2,x² + 2,x - 2,x² - 2,C
+Math,Hard,Solve: √(x + 3) = 5,22,28,32,25,A
+Math,Hard,"If f(x) = x² and g(x) = x + 2, what is f(g(x))?",x² + x + 2,(x + 2)²,x³ + 2x²,x² + 2,B
+Math,Hard,"What is the slope between (2,3) and (6,11)?",2,4,3,1,A
+Math,Hard,Convert 5π/6 radians to degrees,120°,150°,180°,135°,B
+Math,Hard,Convert 270° to radians,5π/4,3π/2,2π/3,3π/4,B
+Math,Hard,"What is the arithmetic mean of 5, 10, 15, 20?",10,17.5,15,12.5,D
+Social Studies,Easy,What is the capital of the United States?,Los Angeles,Boston,New York,Washington D.C.,D
+Social Studies,Easy,What is the capital of Minnesota?,Duluth,Minneapolis,St. Paul,Rochester,C
+Social Studies,Easy,In what year did Christopher Columbus first arrive in the Americas?,1492,1620,1776,1519,A
+Social Studies,Easy,Who wrote the Declaration of Independence?,Thomas Jefferson,John Adams,Benjamin Franklin,George Washington,A
+Social Studies,Easy,What are the three branches of the U.S. government?,"Federal, State, Local","North, South, Central","Executive, Legislative, Judicial","President, Congress, Court",C
+Social Studies,Easy,Which war was fought between the North and South regions of the United States?,Civil War,War of 1812,Revolutionary War,World War I,A
+Social Studies,Easy,In what year did the United States declare independence?,1492,1620,1787,1776,D
+Social Studies,Easy,Who was the first President of the United States?,Thomas Jefferson,Benjamin Franklin,George Washington,John Adams,C
+Social Studies,Easy,What document is the supreme law of the United States?,The Constitution,Declaration of Independence,Bill of Rights,Magna Carta,A
+Social Studies,Easy,How many states are in the United States?,52,51,48,50,D
+Social Studies,Easy,What is the national bird of the United States?,Hawk,Falcon,Bald Eagle,Eagle,C
+Social Studies,Easy,What are the colors of the American flag?,"Red, white, and blue","Blue, yellow, and white","Red, blue, and yellow","Red, white, and green",A
+Social Studies,Easy,How many stripes are on the American flag?,11,50,12,13,D
+Social Studies,Easy,What do the 50 stars on the American flag represent?,50 years of freedom,The original colonies,The 50 states,Historical battles,C
+Social Studies,Easy,What holiday celebrates U.S. independence?,Memorial Day,Independence Day (July 4th),Labor Day,Veterans Day,B
+Social Studies,Easy,Who is known as the 'Father of Our Country'?,Abraham Lincoln,Thomas Jefferson,George Washington,Benjamin Franklin,C
+Social Studies,Easy,What is the largest state in the U.S. by area?,Montana,California,Texas,Alaska,D
+Social Studies,Easy,What ocean is on the East Coast of the United States?,Pacific Ocean,Indian Ocean,Atlantic Ocean,Arctic Ocean,C
+Social Studies,Easy,What ocean is on the West Coast of the United States?,Indian Ocean,Atlantic Ocean,Pacific Ocean,Arctic Ocean,C
+Social Studies,Easy,Which country is directly north of the United States?,Mexico,Canada,Russia,Greenland,B
+Social Studies,Easy,Which country is directly south of the United States?,Canada,Mexico,Brazil,Cuba,B
+Social Studies,Easy,What is the largest city in Minnesota?,Rochester,Duluth,Minneapolis,St. Paul,C
+Social Studies,Easy,What is Minnesota's nickname?,The Golden State,The Prairie State,"Land of 10,000 Lakes",The Sunshine State,C
+Social Studies,Easy,What major river forms part of Minnesota's eastern border?,Colorado River,Missouri River,Mississippi River,Ohio River,C
+Social Studies,Easy,Which Great Lake borders Minnesota?,Lake Ontario,Lake Erie,Lake Superior,Lake Michigan,C
+Social Studies,Easy,What is a peninsula?,An island,A valley,Land surrounded by water on three sides,A mountain,C
+Social Studies,Easy,What is an island?,Land connected to mainland,A desert,A mountain range,Land completely surrounded by water,D
+Social Studies,Easy,What is a continent?,A city,A country,A large landmass,An ocean,C
+Social Studies,Easy,How many continents are there?,5,6,8,7,D
+Social Studies,Easy,Which is the largest continent?,Asia,Africa,Europe,North America,A
+Social Studies,Easy,What is the equator?,A mountain range,An imaginary line around Earth's middle,A river,A country,B
+Social Studies,Easy,What are the four cardinal directions?,"North, South, East, West","Up, Down, Left, Right","Top, Bottom, Side, Center","Forward, Backward, Left, Right",A
+Social Studies,Easy,What does a map's scale show?,Elevation,The relationship between distance on the map and real distance,Temperature,Colors,B
+Social Studies,Easy,What is a map key or legend?,Explanation of symbols used on a map,The map's border,The title,A compass,A
+Social Studies,Easy,What tool shows directions on a map?,Scale,Key,Compass rose,Legend,C
+Social Studies,Easy,What is democracy?,Rule by military,Rule by one person,Government by the people,No government,C
+Social Studies,Easy,What is a citizen?,A visitor,A soldier,A tourist,A legal member of a country,D
+Social Studies,Easy,What is a right?,A direction,A punishment,Something you are allowed to do,A law,C
+Social Studies,Easy,What is a responsibility?,A duty or obligation,A privilege,A right,Something optional,A
+Social Studies,Easy,What does 'freedom of speech' mean?,You must be quiet,You can't speak in public,You can express your opinions,Only adults can talk,C
+Social Studies,Easy,What is a law?,A rule that must be followed,A wish,A suggestion,An opinion,A
+Social Studies,Easy,What is voting?,Choosing leaders or deciding issues,Serving on a jury,Paying taxes,Making a law,A
+Social Studies,Easy,At what age can U.S. citizens vote?,16,18,21,25,B
+Social Studies,Easy,What is the Statue of Liberty?,A battlefield,A president's home,A symbol of freedom,A government building,C
+Social Studies,Easy,Where is the Statue of Liberty located?,Philadelphia,New York,Washington D.C.,Boston,B
+Social Studies,Easy,Who were the Pilgrims?,Early English settlers who came to America,Spanish explorers,Native Americans,French traders,A
+Social Studies,Easy,What ship did the Pilgrims sail on?,Nina,Endeavour,Santa Maria,Mayflower,D
+Social Studies,Easy,What is Thanksgiving?,Independence celebration,A summer festival,A religious holiday only,A holiday celebrating the harvest and cooperation,D
+Social Studies,Easy,Who are Native Americans?,Asian immigrants,The original inhabitants of America,African Americans,European settlers,B
+Social Studies,Easy,What are the Dakota and Ojibwe (Anishinaabe)?,Native American tribes indigenous to Minnesota,European settlers,Mexican tribes,Canadian groups,A
+Social Studies,Easy,What is an economy?,A historical period,A government system,The system of producing and consuming goods and services,A type of map,C
+Social Studies,Easy,What is a producer?,Someone who uses services,Someone who buys goods,A government official,Someone who makes or grows goods,D
+Social Studies,Easy,What is a consumer?,Someone who buys and uses goods and services,A farmer,A factory,Someone who makes goods,A
+Social Studies,Easy,What is supply?,Money,The amount people want,A store,The amount of goods available,D
+Social Studies,Easy,What is demand?,The goods available,The desire for goods and services,Production,A store,B
+Social Studies,Medium,What is the Bill of Rights?,The first ten amendments to the Constitution,The Constitution,The Declaration of Independence,A tax law,A
+Social Studies,Medium,How many amendments does the Constitution have?,27,25,50,10,A
+Social Studies,Medium,What does the First Amendment protect?,Right to bear arms,"Freedom of speech, religion, press, assembly, and petition",Right to vote,Right to a trial,B
+Social Studies,Medium,What does the Second Amendment protect?,Right to vote,Freedom of speech,Right to bear arms,Freedom of religion,C
+Social Studies,Medium,Who is the head of the Executive Branch?,Speaker of the House,Chief Justice,Senate Majority Leader,President,D
+Social Studies,Medium,What is the Legislative Branch?,The President,The Supreme Court,Congress (Senate and House of Representatives),State governments,C
+Social Studies,Medium,What is the Judicial Branch?,State governments,The President,The court system headed by the Supreme Court,Congress,C
+Social Studies,Medium,How many senators does each state have?,Based on population,1,10,2,D
+Social Studies,Medium,How many U.S. Senators are there total?,100,538,435,50,A
+Social Studies,Medium,How is the number of Representatives determined for each state?,Based on state population,Based on state size,Each state gets 2,All states get equal numbers,A
+Social Studies,Medium,Who is Commander in Chief of the military?,The President,Secretary of Defense,Congress,A General,A
+Social Studies,Medium,How long is a President's term?,2 years,4 years,8 years,6 years,B
+Social Studies,Medium,How many terms can a President serve?,3,Unlimited,2,1,C
+Social Studies,Medium,What is the highest court in the United States?,Federal Court,Appeals Court,District Court,Supreme Court,D
+Social Studies,Medium,How many justices are on the Supreme Court?,9,12,11,7,A
+Social Studies,Medium,What is checks and balances?,Budget process,Election system,Banking system,System preventing any branch from becoming too powerful,D
+Social Studies,Medium,What war was fought from 1775-1783?,Revolutionary War,War of 1812,French and Indian War,Civil War,A
+Social Studies,Medium,What was the main cause of the Revolutionary War?,Land disputes,Taxation without representation and British control,Religious freedom,Slavery,B
+Social Studies,Medium,Where was the Declaration of Independence signed?,New York,Washington D.C.,Philadelphia,Boston,C
+Social Studies,Medium,What year was the Constitution written?,1791,1787,1783,1776,B
+Social Studies,Medium,What was the Louisiana Purchase?,Purchasing Florida,Buying Alaska,Purchasing territory from France in 1803,Buying California,C
+Social Studies,Medium,Who was President during the Civil War?,George Washington,Abraham Lincoln,Thomas Jefferson,Andrew Johnson,B
+Social Studies,Medium,What years was the Civil War fought?,1812-1815,1914-1918,1861-1865,1776-1783,C
+Social Studies,Medium,What was the main cause of the Civil War?,Taxes,Religion,Immigration,Slavery and states' rights,D
+Social Studies,Medium,What did the Emancipation Proclamation do?,Created new states,Ended the war,Freed slaves in Confederate states,Lowered taxes,C
+Social Studies,Medium,What amendment abolished slavery?,10th Amendment,1st Amendment,19th Amendment,13th Amendment,D
+Social Studies,Medium,What amendment gave women the right to vote?,15th Amendment,19th Amendment,26th Amendment,21st Amendment,B
+Social Studies,Medium,In what year did women gain the right to vote?,1945,1865,1900,1920,D
+Social Studies,Medium,What amendment gave 18-year-olds the right to vote?,24th Amendment,19th Amendment,27th Amendment,26th Amendment,D
+Social Studies,Medium,Who was the Civil Rights leader known for nonviolent protest?,Booker T. Washington,Martin Luther King Jr.,Malcolm X,Frederick Douglass,B
+Social Studies,Medium,What did Rosa Parks do?,Founded the NAACP,Wrote a book,Refused to give up her bus seat,Led a march,C
+Social Studies,Medium,What was the purpose of the Underground Railroad?,Mail delivery,Mining,Building trains,Helping enslaved people escape to freedom,D
+Social Studies,Medium,Who led the Underground Railroad?,Sojourner Truth,Frederick Douglass,Harriet Tubman,Abraham Lincoln,C
+Social Studies,Medium,What was Manifest Destiny?,Belief that U.S. should expand across North America,A treaty,A law,A battle,A
+Social Studies,Medium,What was the Trail of Tears?,A hiking path,Forced removal of Native Americans from their lands,A railroad,A gold rush route,B
+Social Studies,Medium,What was the Homestead Act?,A tax law,An immigration law,Building homes,Giving land to settlers who would farm it,D
+Social Studies,Medium,What was the Industrial Revolution?,A war,A political movement,Period of major industrialization and technological advancement,A religious movement,C
+Social Studies,Medium,What were the Roaring Twenties?,A prosperous decade of economic growth and cultural change,The Great Depression,A war period,A prohibition era only,A
+Social Studies,Medium,What was the Great Depression?,A happy time,Severe worldwide economic downturn in the 1930s,A war,A celebration,B
+Social Studies,Medium,Who was President during most of the Great Depression and WWII?,Harry Truman,Dwight Eisenhower,Herbert Hoover,Franklin D. Roosevelt,D
+Social Studies,Medium,What was the New Deal?,A trade agreement,FDR's programs to combat the Great Depression,A war strategy,A treaty,B
+Social Studies,Medium,In what year did World War II end?,1918,1939,1945,1950,C
+Social Studies,Medium,What event brought the U.S. into World War II?,Attack on Pearl Harbor,Sinking of Lusitania,D-Day,German invasion of Poland,A
+Social Studies,Medium,When did the attack on Pearl Harbor occur?,"June 6, 1944","May 8, 1945","December 7, 1941","December 7, 1939",C
+Social Studies,Medium,What was the Cold War?,A winter war,Period of tension between U.S. and Soviet Union,A civil war,World War III,B
+Social Studies,Medium,What was the Space Race?,Car racing,Running competition,Competition between U.S. and USSR for space exploration,A video game,C
+Social Studies,Medium,Who was the first person to walk on the moon?,Neil Armstrong,John Glenn,Buzz Aldrin,Alan Shepard,A
+Social Studies,Medium,What year did humans first land on the moon?,1961,1965,1975,1969,D
+Social Studies,Medium,What is the Electoral College?,Congress,A high school,System for electing the President,A university,C
+Social Studies,Medium,What is impeachment?,Charging an official with misconduct,Removing from office,Passing a law,Electing a president,A
+Social Studies,Medium,What is a veto?,Creating a law,Enforcing a law,Approving a law,Rejecting a bill,D
+Social Studies,Medium,What is a primary election?,The general election,Presidential election,Election to choose party candidates,Local election only,C
+Social Studies,Medium,What are political parties?,Government branches,Laws,Social gatherings,Groups with similar political beliefs,D
+Social Studies,Medium,What are the two main political parties in the U.S.?,Democratic and Republican,Federal and State,Progressive and Traditional,Liberal and Conservative,A
+Social Studies,Medium,What is a territory?,A state,A city,A foreign country,An area under U.S. control but not a state,D
+Social Studies,Medium,When did Minnesota become a state?,1776,1803,1858,1889,C
+Social Studies,Medium,What number state was Minnesota?,45th,25th,38th,32nd,D
+Social Studies,Medium,What is Minnesota's state bird?,Bald Eagle,Common Loon,Robin,Cardinal,B
+Social Studies,Medium,What is Minnesota's state flower?,Rose,Sunflower,Violet,Showy Lady's Slipper,D
+Social Studies,Hard,What is federalism?,One central government,Division of power between national and state governments,No government,State governments only,B
+Social Studies,Hard,What is separation of powers?,International boundaries,States separated from federal government,Division of government into three branches,Separating citizens by class,C
+Social Studies,Hard,What is due process?,No trial needed,Quick trials,Fair treatment through the judicial system,Immediate punishment,C
+Social Studies,Hard,What is double jeopardy?,Two crimes,Being tried twice for the same crime,Two punishments,A legal strategy,B
+Social Studies,Hard,What is judicial review?,Electing judges,Supreme Court's power to declare laws unconstitutional,Reviewing trials,Reviewing judges,B
+Social Studies,Hard,What landmark case established judicial review?,Marbury v. Madison,Brown v. Board of Education,Roe v. Wade,Plessy v. Ferguson,A
+Social Studies,Hard,What did Brown v. Board of Education rule?,Ended slavery,Declared school segregation unconstitutional,Created Social Security,Established voting rights,B
+Social Studies,Hard,What was 'separate but equal'?,Integration policy,Education reform,Equal pay law,Doctrine allowing racial segregation,D
+Social Studies,Hard,What case established 'separate but equal'?,Miranda v. Arizona,Brown v. Board,Marbury v. Madison,Plessy v. Ferguson,D
+Social Studies,Hard,What are Miranda Rights?,Rights to remain silent and have an attorney,Education rights,Property rights,Voting rights,A
+Social Studies,Hard,What is a filibuster?,A type of bill,An amendment,A vote,Prolonged speech to delay legislative action,D
+Social Studies,Hard,What is gerrymandering?,Voter registration,Fair districting,Manipulating district boundaries for political advantage,Census taking,C
+Social Studies,Hard,What is a constitutional amendment?,A formal change to the Constitution,A suggestion,A law,A court decision,A
+Social Studies,Hard,How can the Constitution be amended?,President alone,2/3 of Congress and 3/4 of states,Simple majority vote,Supreme Court decision,B
+Social Studies,Hard,What is a caucus?,A meeting of party members to select candidates,A protest,A type of election,A committee,A
+Social Studies,Hard,What is the cabinet?,A storage unit,The Supreme Court,A type of Congress,Group of advisors to the President,D
+Social Studies,Hard,What is the line of succession?,Election order,Order of who becomes President if unable to serve,Inheritance laws,Seniority in Congress,B
+Social Studies,Hard,Who is second in line for the presidency?,Secretary of State,Speaker of the House,Vice President,President Pro Tempore,B
+Social Studies,Hard,What is expressed (enumerated) powers?,Implied powers,Powers specifically listed in the Constitution,Denied powers,State powers,B
+Social Studies,Hard,What are implied powers?,Powers listed in Constitution,Powers not specifically listed but reasonably inferred,State-only powers,Powers denied to government,B
+Social Studies,Hard,What are reserved powers?,Judicial powers,Powers kept by the states,Federal powers,Presidential powers,B
+Social Studies,Hard,What are concurrent powers?,Powers shared by federal and state governments,Powers denied to all,State-only powers,Federal-only powers,A
+Social Studies,Hard,What is popular sovereignty?,Rule by king,Rule by Supreme Court,Government power comes from the people,Military rule,C
+Social Studies,Hard,What is limited government?,Small government,Government power is restricted by law,Unlimited power,No government,B
+Social Studies,Hard,What is inflation?,Stock market rise,General increase in prices and decrease in purchasing power,Falling prices,Economic growth,B
+Social Studies,Hard,What is a recession?,High employment,Economic growth,Significant decline in economic activity,Increased spending,C
+Social Studies,Hard,What is GDP?,Global Development Plan,Gross Domestic Product - total value of goods and services produced,Government Department of Production,Government Debt Program,B
+Social Studies,Hard,What is a monopoly?,Fair competition,Government business,Single company controlling an entire market,Many sellers,C
+Social Studies,Hard,What is opportunity cost?,The price tag,What you give up to get something else,Tax cost,A sale price,B
+Social Studies,Hard,What is scarcity?,Poverty,Expensive items,Abundance,Limited resources to meet unlimited wants,D
+Social Studies,Hard,What is a tariff?,A tax on imported goods,Free trade,A sale,A subsidy,A
+Social Studies,Hard,What is free enterprise?,Communism,No businesses,Government-controlled economy,Economic system with minimal government intervention,D
+Social Studies,Hard,What is supply and demand equilibrium?,Low prices,No market,High prices,Price where supply equals demand,D
+Social Studies,Hard,What was the Missouri Compromise?,Created new territories,Maintained balance of free and slave states,A trade agreement,Ended the Civil War,B
+Social Studies,Hard,What was the Compromise of 1850?,Constitution ratification,Series of laws addressing slavery in new territories,Created states,Ended Revolutionary War,B
+Social Studies,Hard,What was the Monroe Doctrine?,Policy opposing European colonialism in the Americas,Civil rights law,A trade agreement,Domestic policy,A
+Social Studies,Hard,What was the Treaty of Versailles?,Treaty ending World War I,Louisiana Purchase,Ended Revolutionary War,Ended Civil War,A
+Social Studies,Hard,What was the Marshall Plan?,A military strategy,U.S. program to rebuild Europe after WWII,Exploration plan,Education reform,B
+Social Studies,Hard,What was the purpose of NATO?,Military alliance for collective defense,Trade alliance,United Nations replacement,Space exploration,A
+Science,Easy,What is the process by which plants make their own food called?,Photosynthesis,Digestion,Fermentation,Respiration,A
+Science,Easy,What is the center of an atom called?,Nucleus,Proton,Neutron,Electron,A
+Science,Easy,Which planet is known as the Red Planet?,Jupiter,Saturn,Venus,Mars,D
+Science,Easy,What are the three states of matter?,"Hard, Soft, Medium","Solid, Liquid, Gas","Hot, Cold, Warm","Heavy, Light, Medium",B
+Science,Easy,What is H2O commonly known as?,Water,Hydrogen,Carbon dioxide,Oxygen,A
+Science,Easy,What organelle is known as the powerhouse of the cell?,Chloroplast,Ribosome,Mitochondria,Nucleus,C
+Science,Easy,What is the largest organ in the human body?,Heart,Brain,Skin,Liver,C
+Science,Easy,What gas do plants release during photosynthesis?,Carbon dioxide,Hydrogen,Nitrogen,Oxygen,D
+Science,Easy,What gas do humans exhale?,Carbon dioxide,Helium,Oxygen,Nitrogen,A
+Science,Easy,How many bones are in the adult human body?,246,206,186,226,B
+Science,Easy,What is the closest star to Earth?,Sirius,Alpha Centauri,Polaris,The Sun,D
+Science,Easy,What planet is closest to the Sun?,Mars,Earth,Mercury,Venus,C
+Science,Easy,What is the largest planet in our solar system?,Jupiter,Saturn,Uranus,Neptune,A
+Science,Easy,What force keeps planets in orbit around the Sun?,Magnetism,Inertia,Friction,Gravity,D
+Science,Easy,What is the Earth's natural satellite?,The Sun,Mars,The Moon,Venus,C
+Science,Easy,How long does it take Earth to orbit the Sun?,365 days,7 days,30 days,24 hours,A
+Science,Easy,How long does it take Earth to rotate once on its axis?,365 days,30 days,12 hours,24 hours,D
+Science,Easy,What causes day and night?,Earth's rotation on its axis,Clouds,Earth's orbit around Sun,The Moon,A
+Science,Easy,What causes seasons?,Rotation speed,Distance from Sun,Earth's tilted axis as it orbits the Sun,The Moon,C
+Science,Easy,What is an ecosystem?,A type of animal,A plant,A community of organisms and their environment,A rock,C
+Science,Easy,What is a producer in an ecosystem?,An organism that makes its own food,An animal that eats plants,A carnivore,A decomposer,A
+Science,Easy,What is a consumer in an ecosystem?,An organism that makes food,An organism that eats other organisms,Soil,A rock,B
+Science,Easy,What is a decomposer?,A predator,A plant,A producer,An organism that breaks down dead material,D
+Science,Easy,What is a food chain?,A type of plant,A restaurant,The path of energy from one organism to another,A water cycle,C
+Science,Easy,What is a carnivore?,Plant eater,Meat eater,Eats both plants and meat,Doesn't eat,B
+Science,Easy,What is an herbivore?,Decomposer,Plant eater,Eats both,Meat eater,B
+Science,Easy,What is an omnivore?,Meat eater only,Plant eater only,Doesn't eat,Eats both plants and meat,D
+Science,Easy,What is evaporation?,Water falling,Water melting,Water freezing,Water changing from liquid to gas,D
+Science,Easy,What is condensation?,Water boiling,Water freezing,Water melting,Water vapor changing to liquid,D
+Science,Easy,What is precipitation?,Water evaporating,"Water falling from clouds (rain, snow, sleet, hail)",Water condensing,Water flowing,B
+Science,Easy,What are the three types of rocks?,"Old, new, ancient","Hard, soft, rough","Big, medium, small","Igneous, sedimentary, metamorphic",D
+Science,Easy,What type of rock forms from cooled lava or magma?,Sedimentary,Igneous,Metamorphic,Fossil,B
+Science,Easy,What type of rock forms from layers of sediment?,Sedimentary,Crystal,Metamorphic,Igneous,A
+Science,Easy,What type of rock forms from heat and pressure changing existing rock?,Sedimentary,Mineral,Metamorphic,Igneous,C
+Science,Easy,What is the water cycle?,Rivers flowing,Rain only,Ocean currents,"Continuous movement of water on, above, and below Earth",D
+Science,Easy,What is a renewable resource?,Resources that can be replenished naturally,Fossil fuels,Resources that run out,Minerals,A
+Science,Easy,What is a nonrenewable resource?,Plants,Resources that exist in limited amounts and take long to form,Resources that replenish quickly,Water,B
+Science,Easy,Which is a renewable resource?,Oil,Natural gas,Solar energy,Coal,C
+Science,Easy,Which is a nonrenewable resource?,Coal,Wind energy,Solar energy,Hydroelectric power,A
+Science,Easy,What is friction?,A type of energy,A force that opposes motion,A state of matter,Gravity,B
+Science,Easy,What is speed?,Energy,A type of force,How fast something moves,How far something goes,C
+Science,Easy,What is velocity?,Speed in a specific direction,Energy,Force,Just speed,A
+Science,Easy,What is mass?,Weight,Amount of matter in an object,Volume,How much space something takes,B
+Science,Easy,What is volume?,Amount of space an object takes up,Amount of matter,Mass,Weight,A
+Science,Easy,What is density?,Size,Mass per unit volume,Temperature,How heavy something is,B
+Science,Easy,What is matter?,Only liquids,Only solids,Anything that has mass and takes up space,Energy,C
+Science,Easy,What is energy?,A force,Speed,Matter,The ability to do work or cause change,D
+Science,Easy,What is a physical change?,Creating new substances,Burning,Change in form but not identity,Chemical reaction,C
+Science,Easy,What is a chemical change?,Melting,Change in shape only,Change creating new substances with different properties,Freezing,C
+Science,Easy,Which is a physical change?,Burning wood,Cooking an egg,Melting ice,Rusting iron,C
+Science,Easy,Which is a chemical change?,Burning paper,Dissolving sugar,Cutting paper,Breaking glass,A
+Science,Easy,What is the smallest unit of life?,Tissue,Atom,Organ,Cell,D
+Science,Easy,What is an organism?,A rock,A living thing,Energy,A cell part,B
+Science,Easy,What do we call animals without backbones?,Vertebrates,Invertebrates,Mammals,Reptiles,B
+Science,Easy,What do we call animals with backbones?,Vertebrates,Insects,Invertebrates,Arachnids,A
+Science,Easy,What is a mammal?,Animal with scales,Cold-blooded animal,Warm-blooded animal with fur or hair that nurses young,Animal that lays eggs,C
+Science,Easy,What are the five senses?,"Sight, hearing, touch, taste, smell","Seeing, thinking, feeling, moving, breathing","Sight, sound, touch, movement, balance","Sight, hearing, walking, talking, eating",A
+Science,Easy,What system pumps blood through the body?,Nervous system,Circulatory system,Digestive system,Respiratory system,B
+Science,Easy,What system helps you breathe?,Respiratory system,Digestive system,Skeletal system,Circulatory system,A
+Science,Easy,What system breaks down food?,Nervous system,Digestive system,Skeletal system,Respiratory system,B
+Science,Medium,What is the speed of light approximately?,"300,000 km/s","150,000 km/s","500,000 km/s","100,000 km/s",A
+Science,Medium,What is a hypothesis?,The experiment,A proven fact,The conclusion,A testable prediction or educated guess,D
+Science,Medium,What is a controlled experiment?,Random testing,No controls,Experiment with only one variable changed,No variables,C
+Science,Medium,What is a variable in an experiment?,The data,The hypothesis,The conclusion,Something that can be changed or measured,D
+Science,Medium,What is the independent variable?,The result,What is deliberately changed,What is measured,What stays the same,B
+Science,Medium,What is the dependent variable?,The hypothesis,What is measured or observed,What is changed,What stays constant,B
+Science,Medium,What is a control group?,The hypothesis,The tested group,The scientists,The group that receives no treatment for comparison,D
+Science,Medium,What is DNA?,A type of cell,A protein,Genetic material carrying hereditary information,An organ,C
+Science,Medium,Where is DNA found in a cell?,Nucleus,Outside the cell,Cytoplasm only,Cell membrane,A
+Science,Medium,What are genes?,Cells,Segments of DNA that code for traits,Proteins,Organs,B
+Science,Medium,What are inherited traits?,Acquired skills,Environmental changes,Characteristics passed from parents to offspring,Learned behaviors,C
+Science,Medium,What are acquired traits?,Traits from parents,Characteristics developed during an organism's lifetime,DNA,Genetic traits,B
+Science,Medium,What is natural selection?,Human selection,Process where organisms better adapted survive and reproduce,Random breeding,Mutation,B
+Science,Medium,What is adaptation?,A disease,A trait that helps an organism survive in its environment,A behavior,Food,B
+Science,Medium,What is extinction?,Migration,Hibernation,Evolution,When a species completely dies out,D
+Science,Medium,What is a fossil?,A rock,A living organism,A mineral,Preserved remains or traces of ancient life,D
+Science,Medium,What do fossils tell us?,Nothing useful,Future events,Information about past life and environments,Current weather,C
+Science,Medium,What is an element?,A mixture,A pure substance made of one type of atom,A compound,A solution,B
+Science,Medium,What is a compound?,A mixture,A single element,An atom,Two or more elements chemically bonded,D
+Science,Medium,What is a mixture?,A single element,A compound,Two or more substances physically combined,A chemical bond,C
+Science,Medium,What is the chemical symbol for water?,H3O,OH,HO,H2O,D
+Science,Medium,What is the chemical symbol for oxygen?,O2,O,Ox,OX,A
+Science,Medium,What is the chemical symbol for carbon dioxide?,CO2,C2O,O2C,CO,A
+Science,Medium,What is the pH scale used to measure?,Density,How acidic or basic a solution is,Temperature,Mass,B
+Science,Medium,What pH value is neutral?,7,10,0,14,A
+Science,Medium,What pH range indicates an acid?,Above 7,0-7,7-14,Below 7,D
+Science,Medium,What pH range indicates a base?,Below 7,Above 7,0-7,Exactly 7,B
+Science,Medium,What is kinetic energy?,Chemical energy,Energy of motion,Stored energy,Nuclear energy,B
+Science,Medium,What is potential energy?,Energy of motion,Light energy,Stored energy,Sound energy,C
+Science,Medium,What is thermal energy?,Light energy,Chemical energy,Energy from heat and temperature,Sound energy,C
+Science,Medium,What is a conductor?,Insulator,Material that allows energy (heat or electricity) to flow easily,A magnet,A type of battery,B
+Science,Medium,What is an insulator?,A battery,Material that resists energy flow,A conductor,A wire,B
+Science,Medium,Which is a good conductor of electricity?,Rubber,Plastic,Wood,Copper,D
+Science,Medium,Which is a good insulator?,Aluminum,Metal,Copper,Rubber,D
+Science,Medium,What is a circuit?,A light bulb,A path for water,A type of battery,A complete path for electric current,D
+Science,Medium,What is a series circuit?,Broken circuit,No circuit,Single path for current,Multiple paths,C
+Science,Medium,What is a parallel circuit?,Multiple paths for current,No current,Single path,Broken circuit,A
+Science,Medium,What are the three main types of heat transfer?,"Fast, slow, medium","Conduction, convection, radiation","Hot, cold, warm","Solid, liquid, gas",B
+Science,Medium,What is conduction?,Heat transfer through waves,Heat transfer through fluids,No heat transfer,Heat transfer through direct contact,D
+Science,Medium,What is convection?,Heat through direct contact,No movement,Heat transfer through fluid movement,Heat through waves,C
+Science,Medium,What is radiation?,Heat through fluid,Heat transfer through electromagnetic waves,Heat through contact,No heat transfer,B
+Science,Medium,What is the Law of Conservation of Energy?,Energy can be created,Energy disappears,Energy is destroyed,"Energy cannot be created or destroyed, only transformed",D
+Science,Medium,What is an atom?,A cell,A molecule,A compound,The smallest unit of an element,D
+Science,Medium,What is a molecule?,Two or more atoms bonded together,An element,An ion,A single atom,A
+Science,Medium,What are the three main parts of an atom?,"Nucleus, cell wall, membrane","Positive, negative, neutral","Protons, neutrons, electrons","Electrons, ions, neutrons",C
+Science,Medium,What charge does a proton have?,No charge,Neutral,Negative,Positive,D
+Science,Medium,What charge does an electron have?,Neutral,Negative,No charge,Positive,B
+Science,Medium,What charge does a neutron have?,Both positive and negative,Negative,Positive,Neutral (no charge),D
+Science,Medium,Where are protons and neutrons located in an atom?,In the nucleus,In electron shells,Orbiting outside,Everywhere,A
+Science,Medium,Where are electrons located in an atom?,In shells or orbitals around the nucleus,Not in atoms,In the nucleus,In protons,A
+Science,Medium,What is the periodic table?,A calendar,An organized chart of all known elements,A list of molecules,A table of compounds,B
+Science,Medium,What is an earthquake?,An ocean wave,Sudden shaking of Earth's surface,A volcano,A weather event,B
+Science,Medium,What causes earthquakes?,Temperature changes,Rain,Wind,Movement of tectonic plates,D
+Science,Medium,What are tectonic plates?,Ocean floors only,Clouds,Dinner plates,Large pieces of Earth's crust that move,D
+Science,Medium,What is a volcano?,A mountain,A river,An opening in Earth's crust where magma erupts,A valley,C
+Science,Medium,What is magma?,Water,Molten rock beneath Earth's surface,Solid rock,Lava that cooled,B
+Science,Medium,What is lava?,Water,Magma underground,Magma that has reached Earth's surface,Solid rock,C
+Science,Medium,What is weathering?,Building mountains,Predicting weather,Forming fossils,Breaking down of rocks by natural processes,D
+Science,Medium,What is erosion?,Mountain building,"Movement of weathered material by wind, water, or ice",Earthquakes,Rock formation,B
+Science,Medium,What is deposition?,Erosion,Weathering,Dropping of eroded sediment in a new location,Plate movement,C
+Science,Medium,What is a glacier?,"A large, slow-moving mass of ice",A cloud,An ocean,A river,A
+Science,Medium,What do we call the study of weather?,Astronomy,Biology,Geology,Meteorology,D
+Science,Medium,What is climate?,Daily weather,Average weather conditions over a long time,Temperature only,Rain only,B
+Science,Medium,What is a front in weather?,Boundary between two air masses,Clouds,A storm,The beginning,A
+Science,Medium,What is the greenhouse effect?,A type of house,Cooling effect,Growing plants,Trapping of heat in Earth's atmosphere,D
+Science,Medium,What gases are greenhouse gases?,"Carbon dioxide, methane, water vapor",Argon and krypton,Oxygen and nitrogen,Helium and neon,A
+Science,Medium,What is climate change?,Long-term changes in Earth's climate patterns,Daily weather changes,Temperature only,Seasonal changes,A
+Science,Hard,What is Newton's First Law of Motion?,Every action has equal reaction,F = ma,Objects fall at same rate,An object at rest stays at rest unless acted upon by force,D
+Science,Hard,What is Newton's Second Law?,Energy is conserved,Objects at rest stay at rest,Equal and opposite reactions,Force equals mass times acceleration (F=ma),D
+Science,Hard,What is Newton's Third Law?,"For every action, there is an equal and opposite reaction",Objects resist change,F = ma,Gravity pulls down,A
+Science,Hard,What is inertia?,Energy,A force,Speed,The tendency of an object to resist changes in motion,D
+Science,Hard,What is acceleration?,Constant speed,The rate of change of velocity,Distance,Force,B
+Science,Hard,What is momentum?,Mass times velocity,Speed,Force,Energy,A
+Science,Hard,What is work in physics?,Power,Force applied over a distance,Energy,Any activity,B
+Science,Hard,What is power in physics?,Energy,The rate at which work is done,Speed,Force,B
+Science,Hard,What is a simple machine?,A complex robot,An engine,A computer,A device that makes work easier,D
+Science,Hard,Which is a simple machine?,Computer,Car,Lever,Robot,C
+Science,Hard,What is a lever?,A button,A screw,A rigid bar that pivots on a fulcrum,A wheel,C
+Science,Hard,What is mechanical advantage?,Being strong,Speed advantage,No advantage,The factor by which a machine multiplies force,D
+Science,Hard,What is the law of conservation of mass?,Mass disappears,Mass is neither created nor destroyed in chemical reactions,Mass can be created,Mass increases,B
+Science,Hard,What is a chemical equation?,A graph,Symbolic representation of a chemical reaction,A formula,A math problem,B
+Science,Hard,What are reactants?,Catalysts,Products,Results,Substances that start a chemical reaction,D
+Science,Hard,What are products in a reaction?,Starting materials,Catalysts,Substances produced by a chemical reaction,Reactants,C
+Science,Hard,What is a catalyst?,A substance that speeds up a reaction without being consumed,A reactant,A product,An inhibitor,A
+Science,Hard,What is photosynthesis equation?,O2 + H2O → Glucose,Glucose → CO2 + H2O,CO2 + H2O + Light → Glucose + O2,N2 + O2 → NO2,C
+Science,Hard,What is cellular respiration equation?,Glucose + O2 → CO2 + H2O + Energy,Light → Energy,H2O → H2 + O2,CO2 + H2O → Glucose,A
+Science,Hard,What organelle performs photosynthesis?,Mitochondria,Ribosome,Chloroplast,Nucleus,C
+Science,Hard,What are the two main types of cells?,Prokaryotic and eukaryotic,Simple and complex,Plant and animal,Large and small,A
+Science,Hard,What is a prokaryotic cell?,Only in plants,No membrane-bound nucleus,Only in animals,Has a nucleus,B
+Science,Hard,What is a eukaryotic cell?,No nucleus,Has a membrane-bound nucleus and organelles,Only in bacteria,Simple cell,B
+Science,Hard,What is mitosis?,Cell division producing two identical daughter cells,Sexual reproduction,Mutation,Cell death,A
+Science,Hard,What is meiosis?,Cell division producing sex cells with half the chromosomes,Asexual reproduction,Repair,Growth,A
+Science,Hard,How many chromosomes do human body cells have?,100,23,46,92,C
+Science,Hard,How many chromosomes do human sex cells have?,23,12,46,92,A
+Science,Hard,What is genotype?,Genetic makeup of an organism,Size,Behavior,Physical appearance,A
+Science,Hard,What is phenotype?,Genetic code,Genes only,DNA,Observable characteristics of an organism,D
+Science,Hard,What is a dominant allele?,Recessive,Mutation,Hidden trait,Allele that is expressed when present,D
+Science,Hard,What is a recessive allele?,Always expressed,Visible always,Allele expressed only when two copies are present,Dominant,C
+Science,Hard,What is a homozygous genotype?,No alleles,One allele,Two different alleles,Two identical alleles (AA or aa),D
+Science,Hard,What is a heterozygous genotype?,Two same alleles,No alleles,Two different alleles (Aa),Three alleles,C
+Science,Hard,What is a Punnett square used for?,Calculating distance,Measuring area,Predicting offspring genotypes and phenotypes,Graphing data,C
+Science,Hard,What is the particle theory of matter?,Only liquids have particles,Matter is continuous,All matter is made of tiny particles in motion,Matter doesn't move,C
+Science,Hard,What happens to particles when heated?,They move faster and spread out,They stop moving,They disappear,They shrink,A
+Science,Hard,What is an endothermic reaction?,Absorbs heat from surroundings,No heat change,Releases heat,Creates heat,A
+Science,Hard,What is an exothermic reaction?,Cold reaction,Releases heat to surroundings,Absorbs heat,No heat change,B
+Science,Hard,What is the electromagnetic spectrum?,One type of wave,Range of all electromagnetic radiation,Sound waves,Only visible light,B
+Science,Hard,Which has the longest wavelength in EM spectrum?,Gamma rays,UV light,X-rays,Radio waves,D
+Art,Easy,What are the three primary colors?,"Black, white, gray","Red, green, blue","Red, yellow, blue","Orange, green, purple",C
+Art,Easy,What are the three secondary colors?,"Red, orange, yellow","Red, yellow, blue","Orange, green, purple","Blue, green, yellow",C
+Art,Easy,What do you get when you mix red and yellow?,Green,Purple,Orange,Brown,C
+Art,Easy,What do you get when you mix blue and yellow?,Green,Orange,Purple,Brown,A
+Art,Easy,What do you get when you mix red and blue?,Orange,Brown,Green,Purple,D
+Art,Easy,What is a line in art?,A shape,A dot,A mark connecting two points,A color,C
+Art,Easy,What is a shape in art?,A texture,A line,A color,"A flat, enclosed area",D
+Art,Easy,What is form in art?,A color,A three-dimensional object,A line,A flat shape,B
+Art,Easy,What is space in art?,Outer space,A room,A canvas,"The area around, within, or between objects",D
+Art,Easy,What is texture in art?,Size,Shape,How something feels or appears to feel,Color,C
+Art,Easy,What is color in art?,A shape,A form,A line,An element created by light,D
+Art,Easy,What is value in art?,Size,Price,Texture,Lightness or darkness of a color,D
+Art,Easy,What are warm colors?,"Black, white, gray","Blue, green, purple","Red, orange, yellow","Brown, tan, beige",C
+Art,Easy,What are cool colors?,"Red, orange, yellow","Blue, green, purple","Black, white, gray","Brown, tan, pink",B
+Art,Easy,What is a portrait?,A landscape,An artwork showing a person,A still life,An abstract,B
+Art,Easy,What is a landscape?,A still life,A pattern,An artwork showing outdoor scenery,A portrait,C
+Art,Easy,What is a still life?,A portrait,An artwork showing arranged objects,A landscape,A moving scene,B
+Art,Easy,What is abstract art?,Sculpture,Realistic art,Photography,Art that doesn't represent realistic images,D
+Art,Easy,What is symmetry?,Unbalanced,Random placement,Balance where both sides are mirror images,Chaos,C
+Art,Easy,What is asymmetry?,Balance without identical sides,Symmetry,No balance,Perfect balance,A
+Art,Easy,What is pattern in art?,Repeated elements,No repetition,Random marks,One shape,A
+Art,Easy,What is contrast?,Everything the same,Similarity,Obvious differences between elements,Blending,C
+Art,Easy,What is emphasis in art?,Making one element stand out,Making everything equal,Hiding elements,Using one color,A
+Art,Easy,What is unity in art?,Random elements,All parts working together harmoniously,Everything different,Chaos,B
+Art,Easy,What is balance in art?,Falling over,Imbalance,Equal visual weight in a composition,Only one element,C
+Art,Easy,What medium uses water-based paint?,Watercolor,Acrylic only,Charcoal,Oil paint,A
+Art,Easy,What is a sketch?,A final painting,A photograph,"A quick, rough drawing",A sculpture,C
+Art,Easy,What is a canvas?,A pencil,Cloth surface for painting,A brush,A color,B
+Art,Easy,What is a palette?,A frame,A painting,Surface for mixing colors,A brush,C
+Art,Easy,What is sculpture?,A painting,Three-dimensional artwork,A drawing,A photograph,B
+Art,Easy,What is pottery?,Photography,Objects made from clay and hardened by heat,Painting,Drawing,B
+Art,Easy,What is a self-portrait?,An artwork the artist makes of themselves,A still life,A landscape,A portrait of someone else,A
+Art,Easy,What is foreground?,Middle,Far away,The part of a scene that appears closest,Background,C
+Art,Easy,What is background?,Middle,Foreground,Close up,The part of a scene that appears farthest,D
+Art,Easy,What is a horizon line?,A diagonal,A vertical line,A curved line,Where earth/water meets sky,D
+Art,Easy,What are complementary colors?,Colors next to each other,Colors opposite on the color wheel,All colors,Same colors,B
+Art,Easy,What is a color wheel?,A painting,A circular diagram showing color relationships,A spinning wheel,A tool,B
+Art,Easy,What is composition?,A color,A texture,A song,The arrangement of elements in artwork,D
+Art,Easy,What is perspective in art?,Technique creating illusion of depth and space,A color,A view,A shape,A
+Art,Easy,What is proportion?,Color mixing,The size relationship of parts to each other and the whole,A technique,A tool,B
+Art,Medium,Who painted the Mona Lisa?,Leonardo da Vinci,Van Gogh,Michelangelo,Picasso,A
+Art,Medium,Who painted the Starry Night?,Vincent van Gogh,Monet,Rembrandt,Picasso,A
+Art,Medium,Who painted the ceiling of the Sistine Chapel?,Michelangelo,Donatello,Raphael,Leonardo da Vinci,A
+Art,Medium,What art movement is Van Gogh associated with?,Pop Art,Cubism,Post-Impressionism,Realism,C
+Art,Medium,What art movement is Pablo Picasso famous for co-founding?,Surrealism,Cubism,Impressionism,Realism,B
+Art,Medium,What is Impressionism?,Very detailed art,Art emphasizing light and movement with visible brushstrokes,Abstract art,Realistic art,B
+Art,Medium,Who is a famous Impressionist painter?,Picasso,Claude Monet,Leonardo da Vinci,Michelangelo,B
+Art,Medium,What is Cubism?,Nature art,Realistic art,Art showing objects from multiple viewpoints simultaneously,Art with cubes only,C
+Art,Medium,What is Surrealism?,"Art featuring dreamlike, illogical scenes",Very realistic art,Landscape art,Portrait art,A
+Art,Medium,Who is a famous Surrealist?,Picasso,Monet,Leonardo da Vinci,Salvador Dalí,D
+Art,Medium,What is the Renaissance?,Ancient period,Modern period,20th century,Period of artistic rebirth in 14th-17th century Europe,D
+Art,Medium,Which artist is known for The Last Supper?,Raphael,Michelangelo,Donatello,Leonardo da Vinci,D
+Art,Medium,What is fresco painting?,Watercolor,Oil on canvas,Acrylic painting,Painting on wet plaster,D
+Art,Medium,What is printmaking?,Painting,Photography,Creating artworks by printing from a prepared surface,Drawing only,C
+Art,Medium,What is a collage?,A sculpture,A painting,Artwork made by gluing various materials together,A drawing,C
+Art,Medium,What is a mosaic?,Artwork made of small pieces of colored material,A painting,A drawing,A photograph,A
+Art,Medium,What is batik?,A painting style,A sculpture,A drawing method,Wax-resist dyeing technique on fabric,D
+Art,Medium,What is calligraphy?,Typing,Printing,Any writing,The art of beautiful handwriting,D
+Art,Medium,What is origami?,The Japanese art of paper folding,Painting,Sculpture,Drawing,A
+Art,Medium,What is weaving?,Sculpting,Interlacing threads to make fabric,Painting,Drawing,B
+Art,Medium,What is one-point perspective?,Two vanishing points,Three vanishing points,No perspective,Perspective with one vanishing point,D
+Art,Medium,What is a vanishing point?,Where art disappears,Starting point,Point where parallel lines appear to converge,Center of paper,C
+Art,Medium,What is hatching in drawing?,Random marks,Parallel lines to create shading,Dots,Smudging,B
+Art,Medium,What is cross-hatching?,Crossing sets of parallel lines for shading,Dots,One set of lines,Solid color,A
+Art,Medium,What is stippling?,Solid color,Smudging,Using dots to create shading and texture,Lines,C
+Art,Medium,What is blending in art?,Smoothly transitioning between colors or values,Keeping colors separate,Using one color,Outlining,A
+Art,Medium,What is a highlight?,Shadow,Medium value,The lightest area where light hits,The darkest area,C
+Art,Medium,What is a shadow?,Bright spot,The light area,Reflection,The dark area where light is blocked,D
+Art,Medium,What is a cast shadow?,Highlight,Shadow on object,Reflection,Shadow an object throws on another surface,D
+Art,Medium,What is shading?,Adding color,Outlining,Adding value to create illusion of form and depth,Erasing,C
+Art,Medium,What is gesture drawing?,Slow drawing,Final artwork,Quick drawing capturing movement and essence,Detailed drawing,C
+Art,Medium,What is contour drawing?,Abstract drawing,Colored drawing,Shaded drawing,Drawing the outline of a subject,D
+Art,Medium,What is negative space?,The space around and between objects,Positive shapes,Dark areas,Main subject,A
+Art,Medium,What is positive space?,Negative space,Background,Empty space,The space occupied by the main subjects,D
+Art,Medium,What is the rule of thirds?,Dividing in three colors,Using three objects,Three layers,Compositional guideline dividing image into nine parts,D
+Art,Medium,What is mixed media?,Only painting,Only drawing,Artwork using multiple materials and techniques,One medium,C
+Art,Medium,What is an art medium?,The style,The subject,Size of art,The material used to create art,D
+Art,Medium,What is a study in art?,Final piece,A classroom,Practice piece to explore ideas,A theory,C
+Art,Medium,What is the golden ratio?,Mathematical ratio of approximately 1:1.618 found in nature and art,Random ratio,2:1 ratio,1:1 ratio,A
+Art,Medium,What is chiaroscuro?,Bright colors,No contrast,Strong contrast between light and dark,Pastel colors,C
+Art,Medium,What are analogous colors?,Colors next to each other on the color wheel,Opposite colors,All colors,Black and white,A
+Art,Medium,What is monochromatic color scheme?,Two colors,Many colors,Complementary colors,Using variations of one color,D
+Art,Medium,What is a tint?,Pure color,Color mixed with black,Color mixed with white,Color mixed with gray,C
+Art,Medium,What is a shade?,Bright color,Pure color,Color mixed with black,Color mixed with white,C
+Art,Medium,What is a tone?,Color mixed with white only,Pure color,Color mixed with gray,Color mixed with black only,C
+Art,Medium,What is pigment?,A substance that provides color,A canvas,A frame,A brush,A
+Art,Medium,What is a mural?,Sculpture,Small painting,Large painting on a wall,Drawing,C
+Art,Medium,What is installation art?,Large-scale art designed for a specific space,Small sculpture,Traditional painting,Portrait,A
+Art,Medium,What is folk art?,Abstract art,Modern art,Museum art,Art created by ordinary people reflecting cultural traditions,D
+Art,Medium,What is contemporary art?,Art made in the present time,Ancient art,Medieval art,Renaissance art,A
+Art,Hard,What art movement focused on depicting modern life and movement?,Futurism,Impressionism,Realism,Romanticism,A
+Art,Hard,Who painted 'The Persistence of Memory' with melting clocks?,Picasso,Van Gogh,Salvador Dalí,Monet,C
+Art,Hard,What is Abstract Expressionism?,Portrait art,Landscape art,"Post-WWII art emphasizing spontaneous, gestural expression",Realistic art,C
+Art,Hard,Who is famous for drip painting technique?,Jackson Pollock,Monet,Picasso,Da Vinci,A
+Art,Hard,What is Pop Art?,Art movement inspired by popular culture and mass media,Classical art,Popular paintings,Ancient art,A
+Art,Hard,Who is a famous Pop Artist?,Rembrandt,Michelangelo,Monet,Andy Warhol,D
+Art,Hard,What is Minimalism in art?,Realistic art,Very detailed art,Complex art,Art using minimal elements and simple forms,D
+Art,Hard,What is Baroque art characterized by?,"Drama, rich color, and intense light and shadow",Abstract forms,Minimal elements,Simplicity,A
+Art,Hard,Who is a famous Baroque artist?,Monet,Van Gogh,Picasso,Rembrandt van Rijn,D
+Art,Hard,What is Neoclassicism?,Abstract art,New classical music,Modern art,Art inspired by classical antiquity emphasizing order and clarity,D
+Art,Hard,What is Romanticism in art?,Geometric art,Realistic art,Love paintings,"Art emphasizing emotion, nature, and individualism",D
+Art,Hard,What is Realism in art?,Abstract art,Surreal art,Fantasy art,Depicting subjects as they appear in everyday life,D
+Art,Hard,What is Expressionism?,Realistic art,Classical art,Art emphasizing emotional experience over physical reality,Photographic art,C
+Art,Hard,Who painted 'The Scream'?,Edvard Munch,Picasso,Van Gogh,Monet,A
+Art,Hard,What is Art Nouveau?,Pop art,New abstract art,Cubist art,Art style with flowing lines and natural forms,D
+Art,Hard,What is the Bauhaus?,An art movement,A museum,Influential German art school combining crafts and fine arts,A technique,C
+Art,Hard,What is assemblage in art?,Drawing technique,Painting style,Photography,Three-dimensional collage of found objects,D
+Art,Hard,What is kinetic art?,Art with moving parts,Drawing,Painting,Still art,A
+Art,Hard,What is performance art?,Photography,Traditional painting,Art presented through actions by the artist,Sculpture,C
+Art,Hard,What is conceptual art?,Art where the concept is more important than the object,Focusing on technique,Traditional art,Realistic art,A
+Art,Hard,What is pointillism?,Using small dots of color to form an image,Using solid shapes,Using lines,Abstract art,A
+Art,Hard,Who developed pointillism?,Picasso,Van Gogh,Monet,Georges Seurat,D
+Art,Hard,What is Fauvism?,Animal art,Realistic art,"Art movement using vivid, non-naturalistic colors",Monochrome art,C
+Art,Hard,What is Dadaism?,Anti-art movement challenging conventions,Classical art,Realistic art,Traditional art,A
+Art,Hard,What is a trompe-l'oeil?,Art that tricks the eye to see something as three-dimensional,Sculpture,Simple drawing,Abstract art,A
+Art,Hard,What is sfumato?,Sharp outlines,Geometric shapes,Bright colors,"Technique of soft, blurred edges (used by da Vinci)",D
+Art,Hard,What is impasto?,Thick application of paint creating texture,Thin paint,Watercolor technique,Smooth painting,A
+Art,Hard,What is glazing in painting?,Drawing,Solid opaque layers,Adding glass,Applying transparent layers of paint,D
+Art,Hard,What is the Dutch Golden Age?,Ancient period,Renaissance,17th century period of great Dutch art and commerce,Modern period,C
+Art,Hard,What is Art Deco?,1920s-30s style emphasizing geometric shapes and luxury,Modern minimalism,Ancient art,Baroque art,A
+Music,Easy,What is a musical?,Any piece of music,A poetry reading,An instrumental concert,"A theatrical production featuring songs, spoken dialogue, and dance",D
+Music,Medium,What does 'allegro' mean?,"Fast, lively tempo",Slow tempo,Very soft,Very loud,A
+Music,Easy,How many lines are in a standard musical staff?,4,5,6,7,B
+Music,Easy,What does 'piano' (p) mean in musical notation?,A keyboard instrument,Fast tempo,Soft or quiet,Slow tempo,C
+Music,Easy,Which family does the violin belong to?,String family,Woodwind family,Brass family,Percussion family,A
+Music,Medium,What is a minor chord known for?,Bright or happy sound,Loud sound,Sad or melancholic sound,Soft sound,C
+Music,Easy,Which instrument family uses vibrating strings to produce sound?,String,Percussion,Brass,Woodwind,A
+Music,Easy,What is a quartet?,Two performers,Three performers,Five performers,Four performers,D
+Music,Medium,What is a natural sign (♮)?,Makes a note sharper,Adds a beat to a note,Cancels a sharp or flat,Indicates a rest,C
+Music,Easy,What is pitch?,How high or low a sound is,The loudness of a sound,The speed of music,The rhythm pattern,A
+Music,Medium,What does a dot after a note do?,Makes it louder,Adds half of its value to the note,Lowers its pitch,Makes it staccato,B
+Music,Easy,What is opera?,Instrumental music only,"A theatrical work combining singing, acting, and orchestral music",A type of dance,A percussion instrument,B
+Music,Medium,What is country music rooted in?,African drumming,Asian traditions,European opera,American folk music and blues from rural South,D
+Music,Medium,What is rock and roll?,A type of dance only,A type of opera,Classical music,"A genre emerging in the 1950s combining blues, country, and R&B",D
+Music,Medium,What does 'legato' mean?,Play smoothly and connected,Play notes short and detached,Play loudly,Play fast,A
+Music,Medium,What does articulation refer to in music performance?,How loud to play,How clearly and distinctly notes are played,The pitch of notes,The key signature,B
+Music,Medium,What is a musical phrase?,A word in a song,A type of instrument,"A musical idea or sentence, like a line of melody",A dynamic marking,C
+Music,Easy,What is the national anthem of the United States?,The Star-Spangled Banner,America the Beautiful,God Bless America,This Land Is Your Land,A
+Music,Medium,What is a major chord known for?,Bright or happy sound,Sad or dark sound,Dissonant sound,Percussion sound,A
+Music,Easy,What is a chord?,A single note,Three or more notes played simultaneously,A type of rest,A tempo marking,B
+Music,Medium,What is tone color (timbre)?,The pitch of a note,The tempo marking,The volume level,The unique quality or character of a sound,D
+Music,Easy,How many beats does a quarter note receive in 4/4 time?,1/4 beat,1/2 beat,1 beat,2 beats,C
+Music,Medium,What is a pentatonic scale?,A 3-note scale,A 12-note scale,A 7-note scale,A 5-note scale,D
+Music,Medium,Which instrument is NOT part of the woodwind family?,Trombone,Oboe,Clarinet,Saxophone,A
+Music,Easy,What is concert etiquette?,Expected behaviors showing respect for performers and fellow audience members,There are no rules,Doing whatever you want,Leaving whenever you want,A
+Music,Medium,What is monophonic texture?,Multiple melodies played together,A single melodic line without accompaniment,Melody with chordal accompaniment,Complex polyphonic music,B
+Music,Medium,What is active listening in music?,Moving around while listening,Not listening at all,Listening while doing other things,Engaging fully with music by focusing on its elements and meaning,D
+Music,Easy,What is the purpose of music in film and media?,"To enhance mood, build tension, and support storytelling",No purpose,To distract from the story,Only to make it longer,A
+Music,Easy,What does a rest indicate in music?,A period of silence,Play loudly,Play quickly,Repeat the section,A
+Music,Medium,What is a motif (or motive) in music?,The reason for composing,A dynamic marking,A type of rest,A short musical idea that recurs throughout a piece,D
+Music,Easy,What does 'forte' (f) mean in musical notation?,Soft,Loud,Fast,Slow,B
+Music,Medium,How does music reflect culture?,It doesn't,"Music expresses values, traditions, and experiences of different communities",Only through volume,Only through tempo,B
+Music,Easy,What is folk music?,Music created by corporations,Only electronic music,Traditional music passed down through communities and generations,Only classical music,C
+Music,Easy,What is a trio?,Two performers,Four performers,Three performers,Five performers,C
+Music,Easy,What is dynamics in music?,The rhythm pattern,The melody line,The variation in loudness or volume,The key signature,C
+Music,Medium,What is musical expression?,Playing notes mechanically,Playing as fast as possible,Only following the written music,Conveying emotion and meaning through performance choices,D
+Music,Easy,What do percussion instruments have in common?,They all have strings,They all use reeds,"They produce sound when struck, shaken, or scraped",They all have valves,C
+Music,Medium,What should you listen for when analyzing a musical piece?,Only the melody,Only the volume,"Elements like melody, rhythm, harmony, dynamics, and form",Only the tempo,C
+Music,Easy,What is composition?,Performing music,Conducting an ensemble,Listening to music,The process of creating original music,D
+Music,Medium,What is blues music characterized by?,Very fast tempo,Only instrumental music,Expressive vocals and specific chord progressions often expressing sadness,No rhythm,C
+Music,Hard,What is syncopation?,Playing in time,Emphasizing off-beat or unexpected rhythms,Playing very fast,Playing very softly,B
+Music,Easy,What are the lines and spaces on which music is written called?,A staff (or stave),A measure,A scale,A chord,A
+Music,Easy,Which instrument has 88 keys?,Organ,Piano,Harpsichord,Accordion,B
+Music,Easy,Which family does the flute belong to?,String family,Woodwind family,Brass family,Percussion family,B
+Music,Easy,What is improvisation in music?,Creating and performing music spontaneously,Reading music exactly as written,Practicing scales,Tuning instruments,A
+Music,Medium,What is texture in music?,The physical surface of an instrument,How many layers of sound occur simultaneously,The rhythm pattern,The key signature,B
+Music,Easy,What is a lullaby?,A soothing song sung to help children sleep,A marching song,A dance song,A work song,A
+Music,Easy,What does a flat (♭) do to a note?,Raises it by a half step,Lowers it by a half step,Doubles its length,Halves its length,B
+Music,Easy,What does a sharp (♯) do to a note?,Lowers it by a half step,Makes it softer,Makes it louder,Raises it by a half step,D
+Music,Medium,What does 'staccato' mean?,Play smoothly and connected,Play very softly,Play very loudly,Play notes short and detached,D
+Music,Medium,What is form in music?,The shape of an instrument,The volume level,The overall structure or plan of a piece,The tempo,C
+Music,Easy,Why is music important in ceremonies and celebrations?,It's not important,To make noise,Only for entertainment,"Music enhances emotions, creates community, and marks significant events",D
+Music,Easy,Why is it important to evaluate musical performances?,To understand what makes performances effective and improve our own skills,To criticize performers negatively,To show off knowledge,It's not important,A
+Music,Easy,What is harmony?,A single melody line,The rhythm pattern,Two or more notes played simultaneously,The tempo of music,C
+Music,Easy,What are the three main elements of music?,"Beat, tempo, and volume","Rhythm, melody, and harmony","Notes, rests, and clefs","Songs, instruments, and voices",B
+Music,Hard,What is a canon in music?,A type of instrument,A soft passage,A loud passage,A piece where a melody is imitated by one or more voices,D
+Music,Easy,Why is practice important for musicians?,It's not important,Only to waste time,"To develop skills, muscle memory, and musical understanding",To show off,C
+Music,Medium,What does 'diminuendo' or 'decrescendo' mean?,Getting faster,Slowing down,Getting louder,Gradually getting softer,D
+Music,Medium,What is a symphony?,A solo piece,A type of song,A large-scale orchestral work usually with multiple movements,A percussion instrument,C
+Music,Medium,What is jazz?,A genre originating from African American communities featuring improvisation and syncopation,A type of classical music,A type of opera,A marching band style,A
+Music,Easy,What is an orchestra?,"A large ensemble with strings, woodwinds, brass, and percussion",A single instrument,A type of music,A solo singer,A
+Music,Easy,Which family does the trumpet belong to?,Woodwind family,Brass family,String family,Percussion family,B
+Music,Easy,What is a scale?,A measuring device,A type of chord,A series of notes in ascending or descending order,A dynamic marking,C
+Music,Medium,What does 'crescendo' mean?,Gradually getting louder,Getting softer,Getting faster,Staying the same volume,A
+Music,Medium,What is a tie in musical notation?,A bow for string instruments,A curved line connecting two notes of the same pitch to be played as one,A type of rest,A dynamic marking,B
+Music,Easy,How can technology help in creating music?,It can't help,Only by making it louder,"Through recording, notation software, digital instruments, and production tools",Technology isn't used in music,C
+Music,Medium,How does music connect to history?,It doesn't,Music reflects and documents historical events and social movements,Only through dates,Music has no historical connection,B
+Music,Medium,What is a music critic's role?,To analyze and evaluate music thoughtfully and constructively,To always say negative things,To stop performances,To write any opinion without evidence,A
+Music,Medium,What is a spiritual in music history?,A type of dance,A religious song from African American tradition,A classical symphony,An instrumental piece,B
+Music,Easy,What is rhythm?,The melody of a song,The volume of music,The pattern of sounds and silences in time,The pitch of notes,C
+Music,Medium,What is intonation in music?,The rhythm pattern,The tempo,The volume level,The accuracy of pitch,D
+Music,Medium,What period is Mozart most associated with?,Classical,Baroque,Romantic,Modern,A
+Music,Medium,How many notes are in a major scale?,5,7,8 (including the octave),12,C
+Music,Medium,Why do different cultures use different scales and modes?,They don't,Because they're wrong,Musical traditions develop within cultural contexts and aesthetic preferences,No reason,C
+Music,Easy,What does a treble clef indicate?,Low-pitched notes,High-pitched notes,Percussion notes,Bass notes only,B
+Music,Medium,What Native American musical tradition is important in Minnesota?,"Ojibwe and Dakota drumming, singing, and ceremonial music",There are no Native traditions in Minnesota,Only European traditions,Only modern pop music,A
+Music,Medium,Why is it important to study music from different cultures?,It's not important,To find the best culture,Only to compare,To understand and appreciate diverse perspectives and traditions,D
+Music,Easy,What is a measure (or bar) in music?,A type of instrument,A type of note,The loudness marking,A segment of time with a specific number of beats,D
+Music,Medium,What period is Beethoven most associated with?,Baroque,Classical and Romantic,Renaissance,Medieval,B
+Music,Easy,How can music express emotions?,"Through tempo, dynamics, melody, and harmony choices",Music cannot express emotions,Only through words,Only through volume,A
+Music,Medium,What does ABA form mean?,Three completely different sections,Random structure,The same section repeated three times,"A section, a contrasting section, then the first section returns",D
+Music,Easy,What is an ensemble?,A group of musicians performing together,A solo performance,A type of instrument,A musical note,A
+Music,Easy,What does 'tempo' refer to in music?,The loudness of music,The speed or pace of music,The pitch of notes,The texture of music,B
+Music,Easy,Why is collaboration important in music ensembles?,"Musicians must listen, adjust, and work together to create unified sound",It's not important,To compete with each other,To play as individuals only,A
+Music,Easy,What does a repeat sign indicate?,Play the section again,Stop playing,Play louder,Speed up,A
+Music,Medium,"In 4/4 time, what does the top number indicate?",The type of note that gets one beat,How many beats are in each measure,The tempo,The key signature,B
+Music,Easy,What is a duet?,One performer,Two performers,Three performers,Four performers,B
+Music,Easy,How many beats does a half note receive in 4/4 time?,1 beat,2 beats,3 beats,4 beats,B
+Music,Medium,What is a slur in musical notation?,A mistake in playing,A curved line indicating notes should be played smoothly,A type of rest,A tempo marking,B
+Music,Easy,How does rhythm connect to movement and dance?,It doesn't connect,Only through pitch,Only through volume,Rhythm provides the pulse and patterns that coordinate movement,D
+Music,Medium,What period is Bach most associated with?,Renaissance,Classical,Romantic,Baroque,D
+Music,Easy,What is a conductor's main role?,To play the loudest instrument,To sell tickets,To lead and direct the ensemble's performance,To tune the instruments,C
+Music,Medium,What is ostinato?,Playing very loud,A type of rest,A single note,A repeated musical pattern or phrase,D
+Music,Easy,How many beats does a whole note receive in 4/4 time?,1 beat,2 beats,4 beats,3 beats,C
+Music,Medium,What role does music play in social justice movements?,No role,Only entertainment,"Music unifies people, spreads messages, and inspires change",Music prevents change,C
+Music,Medium,What makes a musical performance effective?,Only being loud,Only being fast,"Technical skill, expression, communication, and audience engagement",Only following every note exactly,C
+Music,Medium,What is an octave?,Eight musicians playing together,A type of instrument,The interval between one note and another with half or double its frequency,A dynamic marking,C
+Music,Easy,How can you be a good audience member at a concert?,Talk throughout,Leave early,Use your phone constantly,"Listen attentively, remain quiet during performance, and applaud appropriately",D
+Music,Easy,What is melody in music?,The volume of music,Multiple notes played together,The speed of music,A sequence of single notes that form a tune,D
+Music,Medium,What is a time signature?,The key of the piece,A type of rest,The tempo marking,Numbers indicating how many beats per measure,D
